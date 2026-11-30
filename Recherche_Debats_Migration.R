@@ -184,87 +184,46 @@ cat("============================================\n")
 cat("RECHERCHE DES DÉBATS PARLEMENTAIRES\n")
 cat("============================================\n\n")
 
-Debats_Tous <- NULL
+rechercher_debats <- function(session_id, langue, motif) {
+  cat("  Recherche ", langue, "...", sep = "")
+  debats <- tryCatch({
+    transcriptions <- get_data(table = "Transcript", Language = langue, IdSession = session_id)
+    if (!is.null(transcriptions) && nrow(transcriptions) > 0) {
+      transcriptions |>
+        filter(!is.na(Text)) |>
+        mutate(Text = strip_html(Text)) |>
+        filter(str_detect(Text, .env$motif)) |>
+        mutate(Langue = .env$langue) |>
+        select(
+          ID, IdSession, IdSubject, SortOrder, MeetingDate, MeetingCouncilAbbreviation,
+          SpeakerFullName, SpeakerFunction, ParlGroupAbbreviation, CantonAbbreviation,
+          Text, Langue, Start, End
+        )
+    }
+  }, error = function(e) {
+    cat(" erreur:", conditionMessage(e), "\n")
+    NULL
+  })
+
+  if (is.null(debats) || nrow(debats) == 0) {
+    cat(" 0 trouvés\n")
+    return(NULL)
+  }
+
+  cat(" ", nrow(debats), "trouvés\n")
+  debats
+}
+
+Debats_Tous <- tibble()
 
 for (session_id in SESSIONS_DEBATS) {
   cat("Session", session_id, ":\n")
-  
-  # Recherche en allemand
-  cat("  Recherche DE...")
-  Debats_DE <- tryCatch({
-    get_data(table = "Transcript", Language = "DE", IdSession = session_id) |>
-      filter(!is.na(Text)) |>
-      mutate(Text = strip_html(Text)) |>
-      filter(str_detect(Text, pattern_migration_de)) |>
-      mutate(Langue = "DE") |>
-      select(
-        ID, IdSession, IdSubject, SortOrder, MeetingDate, MeetingCouncilAbbreviation, 
-        SpeakerFullName, SpeakerFunction, ParlGroupAbbreviation, CantonAbbreviation,
-        Text, Langue, Start, End
-      )
-  }, error = function(e) {
-    cat(" erreur:", e$message, "\n")
-    NULL
-  })
-  
-  if (!is.null(Debats_DE) && nrow(Debats_DE) > 0) {
-    cat(" ", nrow(Debats_DE), "trouvés\n")
-  } else {
-    cat(" 0 trouvés\n")
-    Debats_DE <- NULL
-  }
-  
-  # Recherche en français
-  cat("  Recherche FR...")
-  Debats_FR <- tryCatch({
-    get_data(table = "Transcript", Language = "FR", IdSession = session_id) |>
-      filter(!is.na(Text)) |>
-      mutate(Text = strip_html(Text)) |>
-      filter(str_detect(Text, pattern_migration_fr)) |>
-      mutate(Langue = "FR") |>
-      select(
-        ID, IdSession, IdSubject, SortOrder, MeetingDate, MeetingCouncilAbbreviation, 
-        SpeakerFullName, SpeakerFunction, ParlGroupAbbreviation, CantonAbbreviation,
-        Text, Langue, Start, End
-      )
-  }, error = function(e) {
-    cat(" erreur:", e$message, "\n")
-    NULL
-  })
-  
-  if (!is.null(Debats_FR) && nrow(Debats_FR) > 0) {
-    cat(" ", nrow(Debats_FR), "trouvés\n")
-  } else {
-    cat(" 0 trouvés\n")
-    Debats_FR <- NULL
-  }
-  
-  # Recherche en italien
-  cat("  Recherche IT...")
-  Debats_IT <- tryCatch({
-    get_data(table = "Transcript", Language = "IT", IdSession = session_id) |>
-      filter(!is.na(Text)) |>
-      mutate(Text = strip_html(Text)) |>
-      filter(str_detect(Text, pattern_migration_it)) |>
-      mutate(Langue = "IT") |>
-      select(
-        ID, IdSession, IdSubject, SortOrder, MeetingDate, MeetingCouncilAbbreviation, 
-        SpeakerFullName, SpeakerFunction, ParlGroupAbbreviation, CantonAbbreviation,
-        Text, Langue, Start, End
-      )
-  }, error = function(e) {
-    cat(" erreur:", e$message, "\n")
-    NULL
-  })
-  
-  if (!is.null(Debats_IT) && nrow(Debats_IT) > 0) {
-    cat(" ", nrow(Debats_IT), "trouvés\n")
-  } else {
-    cat(" 0 trouvés\n")
-    Debats_IT <- NULL
-  }
-  
-  session_debats <- bind_rows(Debats_DE, Debats_FR, Debats_IT)
+
+  session_debats <- bind_rows(
+    rechercher_debats(session_id, "DE", pattern_migration_de),
+    rechercher_debats(session_id, "FR", pattern_migration_fr),
+    rechercher_debats(session_id, "IT", pattern_migration_it)
+  )
   Debats_Tous <- bind_rows(Debats_Tous, session_debats)
 }
 
@@ -336,8 +295,10 @@ post_validation_pattern <- regex(
 
 # Exclure les textes purement procéduraux (renvoi en commission, etc.)
 # qui ne contiennent aucun autre mot-clé migration
-Debats_Tous <- Debats_Tous |>
-  filter(str_detect(Text, post_validation_pattern))
+if (nrow(Debats_Tous) > 0) {
+  Debats_Tous <- Debats_Tous |>
+    filter(str_detect(Text, post_validation_pattern))
+}
 
 cat("Total débats après post-filtrage:", nrow(Debats_Tous), "\n")
 
@@ -360,7 +321,7 @@ if (Sys.getenv("CI") == "true" && file.exists(FICHIER_DEBATS_JSON)) {
 
 # Récupérer les infos sur les objets parlementaires via SubjectBusiness
 cat("Récupération des infos sur les objets parlementaires...\n")
-subject_ids <- unique(Debats_Tous$IdSubject)
+subject_ids <- unique(Debats_Tous[["IdSubject"]])
 cat("  ->", length(subject_ids), "sujets uniques à enrichir\n")
 
 SubjectBusiness_All <- NULL
