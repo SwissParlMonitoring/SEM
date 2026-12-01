@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated": "2026-11-30T02:23:00",
-    "total_count": 4023,
+    "updated": "2026-12-01T00:40:24",
+    "total_count": 4026,
     "source": "Swiss Parliament API",
     "legislature": 52,
-    "new_ids": ["26.4549", "26.4312", "26.4313", "26.4314", "26.4315", "26.4316", "26.1040", "26.083", "26.317", "26.4708"]
+    "new_ids": ["26.083", "26.317", "26.4708", "26.4728", "26.4729", "26.8068"]
   },
   "session_summary": {
     "session_id": "2026-automne",
@@ -45,6 +45,56 @@
     }
   },
   "items": [
+    {
+      "shortId": "26.4728",
+      "title": "Titre suit",
+      "title_de": "Ukrainische Staatsangehörige fallen durch die Maschen",
+      "title_it": "Titolo segue",
+      "author": "Marti Samira",
+      "party": "PS",
+      "type": "Ip.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-11-30",
+      "date_maj": "2026-12-01",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264728",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264728",
+      "mention": "Élu",
+      "text_de": "<p>In den letzten Wochen berichteten mehrere Zeitungen über mehrere Fälle von pensionierten ukrainischen Personen mit Schutzstatus S. Demnach sind die Unterbringungsstrukturen nicht ausreichend auf die Bedürfnisse älterer und gesundheitlich beeinträchtigter Personen ausgerichtet. Die Betroffenen leben teilweise seit mehreren Jahren in Kollektivunterkünften, teilen sich Schlafzimmer und sanitäre Einrichtungen mit mehreren Personen. Die Wohnbedingungen sind weder ihrem Alter noch ihrer gesundheitlichen Situation angemessen. Aufgrund ihres Alters oder gesundheitlicher Einschränkungen können sie ihren Lebensunterhalt nicht selbst finanzieren. Die ursprünglich temporär gedachte Unterbringung ist somit zur langfristigen oder gar dauerhaften Lebensrealität geworden. Somit ist höchst fragwürdig, ob die bestehenden Regelungen im Asyl- und Sozialhilfebereich den besonderen Bedürfnissen dieser Personengruppe ausreichend Rechnung tragen.<\/p><p>&nbsp;<\/p><p>Der Bundesrat wird deshalb gebeten, folgende Fragen zu beantworten:<\/p><p>&nbsp;<\/p><ul style=\"list-style-type:disc;\"><li>Wie beurteilt der Bundesrat die Tatsache, dass Personen mit Schutzstatus S teilweise deutlich tiefere Miet- und Nebenkostenbudgets erhalten als andere Sozialhilfebeziehende und dadurch auf dem regulären Wohnungsmarkt kaum eine realistische Chance haben?<\/li><li>Welche Mindeststandards gelten für die Unterbringung älterer und gesundheitlich beeinträchtigter Personen im Asylbereich? Werden diese Standards regelmässig überprüft und durchgesetzt?<\/li><li>Wie wird sichergestellt, dass bei der Zuweisung und Unterbringung auch das Alter, der Gesundheitszustand und die individuelle Schutzbedürftigkeit berücksichtigt werden?<\/li><li>Welche Möglichkeiten bestehen heute, Personen mit Schutzstatus S, die aufgrund ihres Alters oder ihrer gesundheitlichen Situation dauerhaft nicht selbstständig für ihren Lebensunterhalt aufkommen können, aus ungeeigneten Kollektivunterkünften in eine angemessene Wohnform zu überführen?<\/li><li>Ist der Bundesrat bereit, gemeinsam mit den Kantonen und Gemeinden zu prüfen, ob für pensionierte und gesundheitlich beeinträchtigte Geflüchtete mit Schutzstatus S ein spezifischer Unterstützungs- und Unterbringungsansatz geschaffen werden sollte?<\/li><li>Welche Massnahmen sieht der Bundesrat vor um sicherzustellen, dass eine vorübergehende Schutzgewährung nicht dazu führt, dass besonders vulnerable Personen über Jahre in einer menschenunwürdigen oder gesundheitlich problematischen Wohnsituation verbleiben?<\/li><\/ul>"
+    },
+    {
+      "shortId": "26.4729",
+      "title": "Titre suit",
+      "title_de": "Anrechnung der Aufenthaltsjahre bei Jugendlichen mit vorläufiger Aufnahme (F-Bewilligung) im Einbürgerungsverfahren",
+      "title_it": "Titolo segue",
+      "author": "Marti Samira",
+      "party": "PS",
+      "type": "Ip.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-11-30",
+      "date_maj": "2026-12-01",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264729",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264729",
+      "mention": "Élu",
+      "text_de": "<p>Gemäss Artikel 9, Abs. 2 des Bürgerrechtsgesetzes (BüG) zählen die in der Schweiz verbrachten Jahre zwischen dem 8. und 18. Lebensjahr für die formellen Voraussetzungen der ordentlichen Einbürgerung doppelt. Diese spezielle Regelung basiert auf der Überzeugung, dass sich Menschen in jungen Jahren besonders schnell und nachhaltig integrieren. Gleichzeitig bestimmt Art. 33, Abs. 1b BüG, dass die Aufenthaltsdauer während einer vorläufigen Aufnahme (F-Bewilligung) in der Schweiz nur zur Hälfte anerkannt wird.<\/p><p>Wenn es sich bei der Berechnung der Aufenthaltsdauer für die ordentliche Einbürgerung handelt, treffen demnach zwei gesetzliche Regelungen aufeinander, die gegensätzliche Effekte haben und daher miteinander verrechnet werden sollten. Aus dem Gesetzestext und den bestehenden Kommentaren geht jedoch nicht hervor, wie dieser spezifische Fall geregelt ist. Dies hat zur Folge, dass es sich um Beurteilungen im Einzelfall handelt. Da eine rasche Integration bei Jugendlichen mit jeglichem Aufenthaltsstatus der Fall ist, stellt sich die Frage, wie diese beiden Regelungen im Einzelfall gewichtet werden und wie sich die Praxis in den verschiedenen Kantonen gestaltet.<\/p><p>Vor diesem Hintergrund wird der Bundesrat um die Beantwortung folgender Fragen gebeten:<\/p><ul><li>Wie wird die gleichzeitige Anwendung von Art. 33, Abs. 1b und Art. 9, Abs. 2 rechtlich interpretiert und im Einzelfall konkret angewendet?<\/li><li>Wie sieht die Praxis dieser Gesetzesanwendung in den verschiedenen Kantonen aus? Bestehen Unterschiede zwischen den unterschiedlichen Kantonen?<\/li><li>Teilt der Bundesrat die Einschätzung, dass die Begründung für die doppelte Zählung der Aufenthaltsdauer zwischen dem 8. und 18. Lebensjahr, dass in dieser Zeit eine schnellere Integration stattfindet, grundsätzlich auch auf vorläufig aufgenommene Jugendliche zutrifft?<\/li><li>Sieht der Bundesrat Handlungs- oder Klarstellungsbedarf bezüglich einer einheitlichen und rechtsgleichen Anwendung dieser Regelungen, um eine Benachteiligung bei den formalen Einbürgerungsvoraussetzungen von Menschen zu vermeiden, die als Jugendliche mit einer F-Bewilligung in der Schweiz gelebt haben?<\/li><\/ul>"
+    },
+    {
+      "shortId": "26.8068",
+      "title": "Qatar : respect des droits de l’homme, notamment concernant les Baha’is. Quelle liberté de religion pour cette communauté ?",
+      "title_de": "Titel folgt",
+      "author": "Fehlmann Rielle Laurence",
+      "party": "PS",
+      "type": "Fra.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-11-30",
+      "date_maj": "2026-12-01",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268068",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268068",
+      "mention": "Élu",
+      "text": "<p>Dans la réponse faite mon interpellation 26.3853, il a été répondu que l’Ambassade de Suisse au Qatar a discuté de la situation des Baha’is en 2025 avec le Comité national des droits de l’homme.&nbsp;<\/p><p>Or, les Baha’ís continuent de subir des expulsions et des restrictions qui suscitent de sérieuses inquiétudes concernant cette minorité religieuse.<br>Lors de la récente visite en Suisse de l’Emir du Qatar, la question du respect des droits de l’homme et notamment celle des Baha’is a-t-elle été abordée&nbsp;?<\/p><p>&nbsp;<\/p><p>&nbsp;<\/p>"
+    },
     {
       "shortId": "26.083",
       "title": "Loi sur les étrangers et l’intégration (Réglementation spéciale pour les voyages à l’étranger effectués par des personnes en provenance d’Ukraine bénéficiaires de la protection provisoire). Modification ",
