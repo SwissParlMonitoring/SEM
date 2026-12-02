@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated": "2026-12-01T09:44:39",
-    "total_count": 4027,
+    "updated": "2026-12-02T09:47:02",
+    "total_count": 4032,
     "source": "Swiss Parliament API",
     "legislature": 52,
-    "new_ids": ["26.083", "26.317", "26.4708", "26.4728", "26.4729", "26.8068", "26.8072"]
+    "new_ids": ["26.083", "26.317", "26.4708", "26.4728", "26.4729", "26.8068", "26.8072", "26.8109", "26.8113", "26.4737", "26.8079", "26.2085"]
   },
   "session_summary": {
     "session_id": "2026-automne",
@@ -46,6 +46,86 @@
   },
   "items": [
     {
+      "shortId": "26.8109",
+      "title": "Titre suit",
+      "title_de": "Frank Urbaniok zur Asylpolitik anhören",
+      "author": "Fehr Düsel Nina",
+      "party": "UDC",
+      "type": "Fra.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-02",
+      "date_maj": "2026-12-02",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268109",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268109",
+      "mention": "Élu",
+      "text_de": "<p>Es kommen zu viele und die Falschen, die Kosten laufen aus dem Ruder, der Unmut in der Bevölkerung wächst. Es braucht eine grundsätzliche Neuausrichtung der Asylpolitik.&nbsp;<br>1. Haben Bundesrat Beat Jans und das SEM Frank Urbaniok, einen der renommiertesten forensischen Psychiater, Migrationsspezialisten und Buchautor angehört?<br>2. Falls nicht, ist eine solche Anhörung demnächst geplant?<br>3. Was halten Sie von den 17 vorgeschlagenen Massnahmen von Frank Urbaniok zur Lösung der drängenden Asylprobleme?<\/p>"
+    },
+    {
+      "shortId": "26.8113",
+      "title": "Titre suit",
+      "title_de": "Wiedereinreisende S-Gesuchsteller landen bei Kantonen und Gemeinden statt beim Bund",
+      "author": "Götte Michael",
+      "party": "UDC",
+      "type": "Fra.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-02",
+      "date_maj": "2026-12-02",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268113",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268113",
+      "mention": "Élu",
+      "text_de": "<p>- Warum weist das SEM Personen, die nach Abschreibung ihres S-Gesuchs erneut einreisen, nicht mehr dem BAZ zu, obwohl es selbst über die Wiederaufnahme entscheidet?&nbsp;<br>- Wie stellt der Bundesrat sicher, dass solche Fälle nicht monatelang auf Kosten der Kantone und Gemeinden hängig bleiben?<\/p>"
+    },
+    {
+      "shortId": "26.4737",
+      "title": "Pour des contrôles d’identité efficaces, simplifiés et respectueux de la personne contrôlée",
+      "title_de": "Titel folgt",
+      "title_it": "Titolo segue",
+      "author": "Poggia Mauro",
+      "party": "MCG",
+      "type": "Mo.",
+      "status": "Eingereicht / Déposé",
+      "council": "SR",
+      "date": "2026-12-01",
+      "date_maj": "2026-12-02",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264737",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264737",
+      "mention": "Élu",
+      "text": "<p>Le Conseil fédéral est chargé de garantir aux autorités cantonales et communales de police, de manière uniforme dans tous les cantons, y compris pour les patrouilles en intervention, un accès effectif et en temps réel aux photographies figurant dans le système d’information central sur la migration (SYMIC).<\/p>"
+    },
+    {
+      "shortId": "26.8079",
+      "title": "La réinstallation de réfugiés a-t-elle repris à plein régime ?",
+      "title_de": "Titel folgt",
+      "author": "Bühler Manfred",
+      "party": "UDC",
+      "type": "Fra.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-01",
+      "date_maj": "2026-12-02",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268079",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268079",
+      "mention": "Élu",
+      "text": "<p>Il semble que le SEM a repris les réinstallations de réfugiés en Suisse<br>1. Depuis le début de l’année 2026 combien de cas de réinstallation sont arrivés en Suisse&nbsp;?<br>2. De quels pays ont -ils été réinstallés&nbsp;?<br>3. Quelle est leur nationalité&nbsp;?<br>4. Avaient-ils tous un lien avec la Suisse?<br>5. A quels cantons ont-ils été attribués&nbsp;?<br>6. Quels sont les frais globaux des voyages de ces différents groupes de réfugiés&nbsp;?<\/p>"
+    },
+    {
+      "shortId": "26.2085",
+      "title": "L’asile est un droit, pas un crime",
+      "title_de": "Asyl ist ein Recht, kein Verbrechen ",
+      "title_it": "L’asilo è un diritto, non un crimine",
+      "author": "Junge Grüne Schweiz und weitere",
+      "type": "Pet.",
+      "status": "Zugewiesen an die behandelnde Kommission / Attribué à la commission compétente",
+      "department": "Parl",
+      "date": "2026-11-24",
+      "date_maj": "2026-12-02",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20262085",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20262085",
+      "mention": "Titre uniquement"
+    },
+    {
       "shortId": "26.8072",
       "title": "Titre suit",
       "title_de": "Warum hat die Schweiz die Dubliner Erklärung nicht unterzeichnet?",
@@ -59,7 +139,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268072",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268072",
       "mention": "Élu",
-      "text_de": "<p>Am Gipfel der Europäischen Politischen Gemeinschaft vom 12. November 2026 in Dublin bekräftigten die Unterzeichnerstaaten der Erklärung über zentrale Grundsätze der europäischen Sicherheit ihre Unterstützung für die Unabhängigkeit, Souveränität und territoriale Integrität von Staaten innerhalb ihrer international anerkannten Grenzen, insbesondere der Ukraine. Die Schweiz hat die Erklärung nicht unterzeichnet.<br>Aus welchen Gründen hat der Bundesrat darauf verzichtet, die Erklärung zu unterzeichnen?<\/p>"
+      "text_de": "<p>Am Gipfel der Europäischen Politischen Gemeinschaft vom 12. November 2026 in Dublin bekräftigten die Unterzeichnerstaaten der Erklärung über zentrale Grundsätze der europäischen Sicherheit ihre Unterstützung für die Unabhängigkeit, Souveränität und territoriale Integrität von Staaten innerhalb ihrer international anerkannten Grenzen, insbesondere der Ukraine. Die Schweiz hat die Erklärung nicht unterzeichnet.<br>Aus welchen Gründen hat der Bundesrat darauf verzichtet, die Erklärung zu unterzeichnen?<\/p>",
+      "tags": "Politique internationale|Politique de sécurité",
+      "tags_de": "Internationale Politik|Sicherheitspolitik",
+      "tags_it": "Politica internazionale|Politica di sicurezza"
     },
     {
       "shortId": "26.4728",
@@ -115,7 +198,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268068",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268068",
       "mention": "Élu",
-      "text": "<p>Dans la réponse faite mon interpellation 26.3853, il a été répondu que l’Ambassade de Suisse au Qatar a discuté de la situation des Baha’is en 2025 avec le Comité national des droits de l’homme.&nbsp;<\/p><p>Or, les Baha’ís continuent de subir des expulsions et des restrictions qui suscitent de sérieuses inquiétudes concernant cette minorité religieuse.<br>Lors de la récente visite en Suisse de l’Emir du Qatar, la question du respect des droits de l’homme et notamment celle des Baha’is a-t-elle été abordée&nbsp;?<\/p><p>&nbsp;<\/p><p>&nbsp;<\/p>"
+      "text": "<p>Dans la réponse faite mon interpellation 26.3853, il a été répondu que l’Ambassade de Suisse au Qatar a discuté de la situation des Baha’is en 2025 avec le Comité national des droits de l’homme.&nbsp;<\/p><p>Or, les Baha’ís continuent de subir des expulsions et des restrictions qui suscitent de sérieuses inquiétudes concernant cette minorité religieuse.<br>Lors de la récente visite en Suisse de l’Emir du Qatar, la question du respect des droits de l’homme et notamment celle des Baha’is a-t-elle été abordée&nbsp;?<\/p><p>&nbsp;<\/p><p>&nbsp;<\/p>",
+      "tags": "Politique internationale|Droit international|Culture",
+      "tags_de": "Internationale Politik|Internationales Recht|Kultur",
+      "tags_it": "Politica internazionale|Diritto internazionale|Cultura"
     },
     {
       "shortId": "26.083",
@@ -6399,7 +6485,7 @@
       "title_it": "Legge sugli stranieri e la loro integrazione (Promozione dell’attività lucrativa dei beneficiari di una protezione provvisoria e agevolazione dell’ammissione di cittadini di Stati terzi che hanno conseguito una formazione in Svizzera). Modifica",
       "party": "Commissions",
       "type": "BRG",
-      "status": "Beratung in Kommission des Ständerates abgeschlossen / Fin des discussions en commission du Conseil des Etats",
+      "status": "In Kommission des Nationalrats / En commission du Conseil national",
       "department": "EJPD",
       "date": "2026-05-27",
       "date_maj": "2026-06-09",
@@ -35857,7 +35943,7 @@
       "title_it": "Legge federale sugli stranieri e la loro integrazione. Ammissione agevolata di stranieri con un diploma universitario svizzero",
       "party": "Commissions",
       "type": "BRG",
-      "status": "Beratung in Kommission des Ständerates abgeschlossen / Fin des discussions en commission du Conseil des Etats",
+      "status": "Erledigt / Liquidé",
       "department": "EJPD",
       "date": "2022-10-19",
       "date_maj": "2026-06-09",
