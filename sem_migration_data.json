@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated": "2026-12-02T09:47:02",
-    "total_count": 4032,
+    "updated": "2026-12-02T16:33:16",
+    "total_count": 4037,
     "source": "Swiss Parliament API",
     "legislature": 52,
-    "new_ids": ["26.083", "26.317", "26.4708", "26.4728", "26.4729", "26.8068", "26.8072", "26.8109", "26.8113", "26.4737", "26.8079", "26.2085"]
+    "new_ids": ["26.083", "26.317", "26.4708", "26.4728", "26.4729", "26.8068", "26.8072", "26.8109", "26.8113", "26.4737", "26.8079", "26.2085", "26.4751", "26.8157", "26.8158", "26.8167", "26.8174"]
   },
   "session_summary": {
     "session_id": "2026-automne",
@@ -46,6 +46,87 @@
   },
   "items": [
     {
+      "shortId": "26.4751",
+      "title": "Titre suit",
+      "title_de": "Wie lässt sich die Wirkung von Asylreformen besser abschätzen?",
+      "title_it": "Titolo segue",
+      "author": "Vietze Kris",
+      "party": "PLR",
+      "type": "Ip.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-02",
+      "date_maj": "2026-12-02",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264751",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264751",
+      "mention": "Élu",
+      "text_de": "<p>Der Bundesrat wird um die Beantwortung folgender Fragen gebeten:<br>&nbsp;<\/p><ol><li>Hat der Bund bereits anhand von Daten aus früheren Verfahren untersucht, was einzelne Reformvorschläge im Asyl- und Aufenthaltsrecht damals verändert hätten? Wenn ja, welche Vorschläge hat er geprüft und mit welchem Ergebnis?<br>&nbsp;<\/li><li><p>Liesse sich so untersuchen, ob die Behörden bei einer stärkeren Trennung von Schutzgewährung und eigenständigem Aufenthaltsrecht anders über einen Wechsel des Aufenthaltsstatus entschieden hätten? Wie verlässlich liesse sich darüber hinaus abschätzen, wie lange die Betroffenen geblieben wären und für wen eine Rückkehr tatsächlich möglich gewesen wäre?<\/p><p>&nbsp;<\/p><\/li><li><p>Welche Daten zu den damaligen Entscheiden und zum weiteren Aufenthalt der Betroffenen stehen für solche Vergleiche zur Verfügung? Welche Methoden eignen sich dafür und wo liegen ihre Grenzen?<\/p><p>&nbsp;<\/p><\/li><li>Für welche Reformvorschläge sieht der Bund solche Vergleiche im Rahmen der Asylstrategie 2027 vor? Falls keine vorgesehen sind, aus welchen Gründen?<br><br>&nbsp;<\/li><\/ol>"
+    },
+    {
+      "shortId": "26.8157",
+      "title": "Titre suit",
+      "title_de": "Chaos im Bundesasylzentrum Altstätten – lässt der Bundesrat das St. Galler Rheintal im Stich?",
+      "author": "Egger Mike",
+      "party": "UDC",
+      "type": "Fra.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-02",
+      "date_maj": "2026-12-02",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268157",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268157",
+      "mention": "Élu",
+      "text_de": "<p>Aufgrund der unhaltbaren Zustände rund um das Bundesasylzentrum in Altstätten (SG) hat der Stadtpräsident dem SEM mit Schreiben vom 17. November 2026 einen berechtigten Forderungskatalog unterbreitet.<br>Ist der Bundesrat bereit, dafür zu sorgen, dass das SEM innerhalb der von der Stadt Altstätten gesetzten Frist von 20 Tagen zu den Forderungen Stellung nimmt und diese konsequent umsetzt, insbesondere hinsichtlich der Öffnungszeiten des Bundesasylzentrums?<\/p>"
+    },
+    {
+      "shortId": "26.8158",
+      "title": "Gaza: accès à l'aide humanitaire de la Suisse ?",
+      "title_de": "Titel folgt",
+      "author": "Fehlmann Rielle Laurence",
+      "party": "PS",
+      "type": "Fra.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-02",
+      "date_maj": "2026-12-02",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268158",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268158",
+      "mention": "Élu",
+      "text": "<p>La Suisse a annoncé, par l’intermédiaire de l’Organisation internationale pour les migrations (OIM), la fourniture de 300 tentes familiales adaptées à l’hiver et de 2 000 bâches pour Gaza.&nbsp;<br>Combien d’entre elles sont arrivées dans la bande de Gaza et combien ont déjà été distribuées aux familles déplacées ?<\/p>"
+    },
+    {
+      "shortId": "26.8167",
+      "title": "Titre suit",
+      "title_de": "Hat der Bundesrat zwei Jahre nach dem Sturz des Assad-Regimes endlich eine neue Syrien-Asylpraxis etabliert?",
+      "author": "Schmid Pascal",
+      "party": "UDC",
+      "type": "Fra.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-02",
+      "date_maj": "2026-12-02",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268167",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268167",
+      "mention": "Élu",
+      "text_de": "<p>Zwei Jahre nach dem Sturz des Assad-Regimes stellen sich diverse Fragen zur Syrien-Asylpraxis, zumal der Bundesrat offenbar bereit ist, einen Rückkehrplan zu erstellen (25.4781 25.7124 24.8047):<br>- Wie vielen Syrern wurde seither Asyl oder die vorläufige Aufnahme gewährt (nur nationale Verfahren ohne Dublin; Anzahl/Anteil)?&nbsp;<br>- Wie viele vorläufige Aufnahmen wurden seither überprüft und aufgehoben (Anzahl/Anteil)?<br>- Wie viele Asylgewährungen wurden seither überprüft und aufgehoben (Anzahl/Anteil)?<\/p>"
+    },
+    {
+      "shortId": "26.8174",
+      "title": "Titre suit",
+      "title_de": "773 Dublin-Fälle endlich nach Italien zurückführen!",
+      "author": "Knutti Thomas",
+      "party": "UDC",
+      "type": "Fra.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-02",
+      "date_maj": "2026-12-02",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268174",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268174",
+      "mention": "Élu",
+      "text_de": "<p>In der Schweiz sind bis zu 4’000 Dublin-Fälle mit Italien hängig.<br>1. Wie viele Rückführungen von Dublin-Fällen nach Italien wurden seit der Wiederaufnahme der Rückführungen bis heute tatsächlich vollzogen?<br>2. Ab wann wird der Bundesrat die Rückführungen von Dublin-Fällen nach Italien konsequent und ohne weitere Verzögerungen vollziehen?<br>3. Bis wann werden die 773 hängigen Asylsuchenden, für deren Rückführung nach Italien die Voraussetzungen bestehen, tatsächlich nach Italien zurückgeführt?<\/p>"
+    },
+    {
       "shortId": "26.8109",
       "title": "Titre suit",
       "title_de": "Frank Urbaniok zur Asylpolitik anhören",
@@ -63,7 +144,7 @@
     },
     {
       "shortId": "26.8113",
-      "title": "Titre suit",
+      "title": "Les personnes demandant le statut S qui reviennent en Suisse sont dirigées vers les cantons et les communes plutôt que vers la Confédération",
       "title_de": "Wiedereinreisende S-Gesuchsteller landen bei Kantonen und Gemeinden statt beim Bund",
       "author": "Götte Michael",
       "party": "UDC",
@@ -75,6 +156,7 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268113",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268113",
       "mention": "Élu",
+      "text": "<p>- Pourquoi le SEM n’adresse-t-il plus les personnes qui reviennent en Suisse après le classement de leur demande de statut&nbsp;S au centre fédéral pour requérants d’asile, puisque c’est lui qui est chargé de statuer sur la reprise en charge&nbsp;?&nbsp;<br>- Comment le Conseil fédéral veille-t-il à ce que de tels cas ne restent pas en suspens pendant des mois aux frais des cantons et des communes&nbsp;?<\/p>",
       "text_de": "<p>- Warum weist das SEM Personen, die nach Abschreibung ihres S-Gesuchs erneut einreisen, nicht mehr dem BAZ zu, obwohl es selbst über die Wiederaufnahme entscheidet?&nbsp;<br>- Wie stellt der Bundesrat sicher, dass solche Fälle nicht monatelang auf Kosten der Kantone und Gemeinden hängig bleiben?<\/p>"
     },
     {
@@ -92,7 +174,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264737",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264737",
       "mention": "Élu",
-      "text": "<p>Le Conseil fédéral est chargé de garantir aux autorités cantonales et communales de police, de manière uniforme dans tous les cantons, y compris pour les patrouilles en intervention, un accès effectif et en temps réel aux photographies figurant dans le système d’information central sur la migration (SYMIC).<\/p>"
+      "text": "<p>Le Conseil fédéral est chargé de garantir aux autorités cantonales et communales de police, de manière uniforme dans tous les cantons, y compris pour les patrouilles en intervention, un accès effectif et en temps réel aux photographies figurant dans le système d’information central sur la migration (SYMIC).<\/p>",
+      "tags": "Politique de sécurité|Droits de l'homme|Politique migratoire",
+      "tags_de": "Sicherheitspolitik|Menschenrechte|Migration",
+      "tags_it": "Politica di sicurezza|Diritti umani|Migrazione"
     },
     {
       "shortId": "26.8079",
