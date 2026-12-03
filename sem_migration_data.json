@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated": "2026-12-03T14:09:00",
-    "total_count": 4040,
+    "updated": "2026-12-03T20:51:01",
+    "total_count": 4042,
     "source": "Swiss Parliament API",
     "legislature": 52,
-    "new_ids": ["26.083", "26.317", "26.4708", "26.4728", "26.4729", "26.8068", "26.8072", "26.8109", "26.8113", "26.4737", "26.8079", "26.2085", "26.4751", "26.8157", "26.8158", "26.8167", "26.8174", "26.4755", "26.4756", "26.8129"]
+    "new_ids": ["26.083", "26.317", "26.4708", "26.4728", "26.4729", "26.8068", "26.8072", "26.8109", "26.8113", "26.4737", "26.8079", "26.2085", "26.4751", "26.8157", "26.8158", "26.8167", "26.8174", "26.4755", "26.4756", "26.8129", "26.4762", "26.8179"]
   },
   "session_summary": {
     "session_id": "2026-automne",
@@ -46,6 +46,22 @@
   },
   "items": [
     {
+      "shortId": "26.4762",
+      "title": "Titre suit",
+      "title_de": "Überprüfung vorläufiger Aufnahmen und Umgang mit ungeklärter Identität. Wie vollzieht der Bund das geltende Recht?",
+      "title_it": "Titolo segue",
+      "author": "FDP-Liberale Fraktion",
+      "type": "Ip.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-03",
+      "date_maj": "2026-12-03",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264762",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264762",
+      "mention": "Élu",
+      "text_de": "<p>Nach Artikel 84 Abs. 1 AIG überprüft das Staatssekretariat für Migration periodisch, ob die Voraussetzungen für eine vorläufige Aufnahme weiterhin erfüllt sind. Der Bericht des Bundesrates zur Motion 18.3409 dokumentiert eine Überprüfung bei eritreischen Staatsangehörigen. Uns interessiert, wie das SEM seinen gesetzlichen Auftrag seither erfüllt und wie es gemeinsam mit den Kantonen vorgeht, wenn die Identität ungeklärt bleibt oder konkrete Hinweise auf eine Täuschung vorliegen.<\/p><p>Wir bitten den Bundesrat, folgende Fragen zu beantworten:<\/p><ol><li>In welchen Abständen und nach welchen Kriterien überprüft das SEM, ob die Voraussetzungen für eine vorläufige Aufnahme weiterhin erfüllt sind? Wie stellt es sicher, dass auch Fälle ohne Meldung eines Kantons periodisch überprüft werden?<\/li><li>Wie viele vorläufige Aufnahmen hat das SEM seit 2021 pro Jahr materiell überprüft? Wie viele Aufhebungsverfügungen sind daraus hervorgegangen, wie viele wurden rechtskräftig und in wie vielen dieser Fälle ist die Ausreise dokumentiert? Ich bitte um die Gesamtzahlen und um einen gesonderten Ausweis für eritreische Staatsangehörige.<\/li><li>Bei wie vielen abgeschlossenen Asylverfahren blieb die Identität der betroffenen Person seit 2021 ungeklärt? Wie unterscheidet das SEM in seiner Praxis zwischen fehlenden Dokumenten, einer Verletzung der Mitwirkungspflicht und einer nachgewiesenen Täuschung? Wie oft hat die seit April 2025 zulässige Auswertung elektronischer Datenträger zur Klärung der Identität beigetragen?<\/li><li>Wie viele Fälle nachgewiesener Täuschung über Identität oder Herkunft hat das SEM seit 2021 festgestellt? In wie vielen Fällen wurde ein Statusentscheid überprüft, die zuständige kantonale Behörde informiert oder Strafanzeige erstattet?<\/li><li>Wie viele Fälle von Heimatreisen anerkannter Flüchtlinge hat das SEM seit 2021 abgeklärt? Wie oft führten diese Abklärungen zur Aberkennung der Flüchtlingseigenschaft oder zum Widerruf des Asyls? Wie viele dieser Fälle haben das Schweizer Staatsgebiet tatsächlich verlassen? Wie stellt das SEM sicher, dass die zuständige kantonale Behörde die Auswirkungen auf eine bestehende Aufenthalts- oder Niederlassungsbewilligung prüfen kann?<\/li><li>Falls die verlangten Zahlen ganz oder teilweise fehlen, welche Angaben fehlen konkret? Wie überprüft das EJPD in diesen Bereichen die Wirksamkeit des Vollzugs, und bis wann kann es dem Parlament belastbare Zahlen vorlegen?<\/li><\/ol>"
+    },
+    {
       "shortId": "26.4755",
       "title": "Poursuites transfrontalières. Étendre les droits d'intervention des policiers suisses en France",
       "title_de": "Titel folgt",
@@ -78,6 +94,26 @@
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264756",
       "mention": "Élu",
       "text": "<p>Le Conseil fédéral est chargé de négocier avec la France une révision de l'article 13 de l'accord du 9 octobre 2007 relatif à la coopération transfrontalière en matière judiciaire, policière et douanière afin de permettre aux agents poursuivants, sur une base de réciprocité, d'interpeller et de retenir provisoirement les personnes poursuivies sur le territoire de l'autre État lorsque les autorités compétentes de celui-ci ne sont pas en mesure d'intervenir à temps.<\/p>"
+    },
+    {
+      "shortId": "26.8179",
+      "title": "Voyage en Corée du Nord. Coûts et utilité",
+      "title_de": "Nordkorea:  Kosten und bleibender Nutzen",
+      "author": "Bullakaj Arbër",
+      "party": "PS",
+      "type": "Fra.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-02",
+      "date_maj": "2026-12-03",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268179",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268179",
+      "mention": "Élu",
+      "text": "<p>- À combien se sont élevés les coûts totaux du voyage en Corée du conseiller fédéral Ignazio Cassis et de sa délégation, effectué du 29&nbsp;au&nbsp;31&nbsp;octobre&nbsp;2026&nbsp;? Quelle part correspondait à la visite de la Corée du Nord&nbsp;? À combien se sont élevés les coûts liés à la réouverture, à l’activité et à la fermeture du bureau de Pyongyang&nbsp;?<br>- Quelle utilité ce voyage a-t-il encore à la suite de la fermeture du bureau et de l’expulsion du représentant suisse&nbsp;? Que pense le Conseil fédéral du rapport coûts-bénéfices&nbsp;?&nbsp;<\/p>",
+      "text_de": "<p>- Wie hoch waren die Gesamtkosten der Korea-Reise von Bundesrat Cassis und seiner Delegation vom 29.–31. Oktober 2026, welcher Anteil entfiel auf Nordkorea und welche Kosten entstanden für Wiedereröffnung, Betrieb und Schliessung des Büros in Pjöngjang?<br>- Welche konkreten Ergebnisse haben nach der angeordneten Büroschliessung und der Ausweisung des Schweizer Vertreters Bestand, und wie beurteilt der Bundesrat das Verhältnis von Aufwand und Nutzen?&nbsp;<\/p>",
+      "tags": "Politique d'Etat|Politique internationale|Finances",
+      "tags_de": "Staatspolitik|Internationale Politik|Finanzwesen",
+      "tags_it": "Politica nazionale|Politica internazionale|Finanze"
     },
     {
       "shortId": "26.8129",
@@ -199,7 +235,7 @@
     },
     {
       "shortId": "26.8167",
-      "title": "Titre suit",
+      "title": "Deux ans après la chute du régime d’Assad, le Conseil fédéral a-t-il enfin mis en place une nouvelle pratique en matière d’asile pour les ressortissants syriens ?",
       "title_de": "Hat der Bundesrat zwei Jahre nach dem Sturz des Assad-Regimes endlich eine neue Syrien-Asylpraxis etabliert?",
       "author": "Schmid Pascal",
       "party": "UDC",
@@ -211,6 +247,7 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268167",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268167",
       "mention": "Élu",
+      "text": "<p>Deux ans après la chute du régime d’Assad, diverses questions se posent concernant la pratique en matière d’asile pour les ressortissants syriens, d’autant plus que le Conseil fédéral semble disposé à élaborer un plan de retour (25.4781&nbsp;; 25.7124&nbsp;; 24.8047)&nbsp;:<br>- À combien de Syriens a-t-on accordé l’asile ou l’admission provisoire depuis lors (uniquement dans le cadre de procédures nationales, hors Dublin&nbsp;; nombre/pourcentage)&nbsp;?&nbsp;<br>- Combien d’admissions provisoires ont été réexaminées et levées depuis lors (nombre/pourcentage)&nbsp;?<br>- Combien de décisions d’octroi d’asile ont été réexaminées et révoquées depuis lors (nombre/pourcentage)&nbsp;?<\/p>",
       "text_de": "<p>Zwei Jahre nach dem Sturz des Assad-Regimes stellen sich diverse Fragen zur Syrien-Asylpraxis, zumal der Bundesrat offenbar bereit ist, einen Rückkehrplan zu erstellen (25.4781 25.7124 24.8047):<br>- Wie vielen Syrern wurde seither Asyl oder die vorläufige Aufnahme gewährt (nur nationale Verfahren ohne Dublin; Anzahl/Anteil)?&nbsp;<br>- Wie viele vorläufige Aufnahmen wurden seither überprüft und aufgehoben (Anzahl/Anteil)?<br>- Wie viele Asylgewährungen wurden seither überprüft und aufgehoben (Anzahl/Anteil)?<\/p>",
       "tags": "Politique migratoire",
       "tags_de": "Migration",
@@ -258,7 +295,7 @@
     {
       "shortId": "26.8079",
       "title": "La réinstallation de réfugiés a-t-elle repris à plein régime ?",
-      "title_de": "Titel folgt",
+      "title_de": "Ist das Resettlement von Flüchtlingen wieder in vollem Gange?",
       "author": "Bühler Manfred",
       "party": "UDC",
       "type": "Fra.",
@@ -269,7 +306,8 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268079",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268079",
       "mention": "Élu",
-      "text": "<p>Il semble que le SEM a repris les réinstallations de réfugiés en Suisse<br>1. Depuis le début de l’année 2026 combien de cas de réinstallation sont arrivés en Suisse&nbsp;?<br>2. De quels pays ont -ils été réinstallés&nbsp;?<br>3. Quelle est leur nationalité&nbsp;?<br>4. Avaient-ils tous un lien avec la Suisse?<br>5. A quels cantons ont-ils été attribués&nbsp;?<br>6. Quels sont les frais globaux des voyages de ces différents groupes de réfugiés&nbsp;?<\/p>"
+      "text": "<p>Il semble que le SEM a repris les réinstallations de réfugiés en Suisse<br>1. Depuis le début de l’année 2026 combien de cas de réinstallation sont arrivés en Suisse&nbsp;?<br>2. De quels pays ont -ils été réinstallés&nbsp;?<br>3. Quelle est leur nationalité&nbsp;?<br>4. Avaient-ils tous un lien avec la Suisse?<br>5. A quels cantons ont-ils été attribués&nbsp;?<br>6. Quels sont les frais globaux des voyages de ces différents groupes de réfugiés&nbsp;?<\/p>",
+      "text_de": "<p>Das Staatssekretariat für Migration hat offenbar die Neuansiedlung von Flüchtlingen in der Schweiz wieder aufgenommen.<br>1. Wie viele Resettlement-Fälle gab es in der Schweiz seit Anfang&nbsp;2026?<br>2. Aus welchen Ländern wurden sie neu angesiedelt?<br>3. Welche Staatsangehörigkeiten haben sie?<br>4. Hatten sie alle eine Verbindung zur Schweiz?<br>5. Welchen Kantonen wurden sie zugewiesen?<br>6. Wie hoch sind die Gesamtkosten für die Reisen der verschiedenen Flüchtlingsgruppen?<\/p>"
     },
     {
       "shortId": "26.2085",
@@ -348,7 +386,7 @@
     {
       "shortId": "26.8068",
       "title": "Qatar : respect des droits de l’homme, notamment concernant les Baha’is. Quelle liberté de religion pour cette communauté ?",
-      "title_de": "Titel folgt",
+      "title_de": "Katar: Wahrung der Menschenrechte, insbesondere im Fall der Bahá’í. Wie steht es um die Religionsfreiheit dieser Gemeinschaft?",
       "author": "Fehlmann Rielle Laurence",
       "party": "PS",
       "type": "Fra.",
@@ -360,6 +398,7 @@
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268068",
       "mention": "Élu",
       "text": "<p>Dans la réponse faite mon interpellation 26.3853, il a été répondu que l’Ambassade de Suisse au Qatar a discuté de la situation des Baha’is en 2025 avec le Comité national des droits de l’homme.&nbsp;<\/p><p>Or, les Baha’ís continuent de subir des expulsions et des restrictions qui suscitent de sérieuses inquiétudes concernant cette minorité religieuse.<br>Lors de la récente visite en Suisse de l’Emir du Qatar, la question du respect des droits de l’homme et notamment celle des Baha’is a-t-elle été abordée&nbsp;?<\/p><p>&nbsp;<\/p><p>&nbsp;<\/p>",
+      "text_de": "<p>In seiner Antwort auf meine Interpellation&nbsp;26.3853 hat der Bundesrat ausgeführt, dass die Schweizer Botschaft in Katar die Situation der Bahá’í 2025 mit dem National Committee for Human Rights besprochen hat.&nbsp;<\/p><p>Allerdings sind die Bahá’í weiterhin Ausweisungen und Einschränkungen ausgesetzt, was Anlass zu grosser Sorge um diese religiöse Minderheit gibt.<br>Wurde beim kürzlichen Besuch des Emirs von Katar in der Schweiz die Wahrung der Menschenrechte und insbesondere die Situation der Bahá’í angesprochen?<\/p><p>&nbsp;<\/p><p>&nbsp;<\/p>",
       "tags": "Politique internationale|Droit international|Culture",
       "tags_de": "Internationale Politik|Internationales Recht|Kultur",
       "tags_it": "Politica internazionale|Diritto internazionale|Cultura"
