@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated": "2026-12-03T20:51:01",
-    "total_count": 4042,
+    "updated": "2026-12-04T10:32:05",
+    "total_count": 4043,
     "source": "Swiss Parliament API",
     "legislature": 52,
-    "new_ids": ["26.083", "26.317", "26.4708", "26.4728", "26.4729", "26.8068", "26.8072", "26.8109", "26.8113", "26.4737", "26.8079", "26.2085", "26.4751", "26.8157", "26.8158", "26.8167", "26.8174", "26.4755", "26.4756", "26.8129", "26.4762", "26.8179"]
+    "new_ids": ["26.083", "26.317", "26.4708", "26.4728", "26.4729", "26.8068", "26.8072", "26.8109", "26.8113", "26.4737", "26.8079", "26.2085", "26.4751", "26.8157", "26.8158", "26.8167", "26.8174", "26.4755", "26.4756", "26.8129", "26.4762", "26.8179", "26.8099"]
   },
   "session_summary": {
     "session_id": "2026-automne",
@@ -46,20 +46,24 @@
   },
   "items": [
     {
-      "shortId": "26.4762",
-      "title": "Titre suit",
-      "title_de": "Überprüfung vorläufiger Aufnahmen und Umgang mit ungeklärter Identität. Wie vollzieht der Bund das geltende Recht?",
-      "title_it": "Titolo segue",
-      "author": "FDP-Liberale Fraktion",
-      "type": "Ip.",
+      "shortId": "26.8099",
+      "title": "Non-renvoi de l’arrêt du TAF concernant le déploiement de la fibre optique par Swisscom ",
+      "title_de": "Nichtweiterzug des BVG-Urteils betreffend des Glasfaserausbaus der Swisscom ",
+      "author": "Masshardt Nadine",
+      "party": "PS",
+      "type": "Fra.",
       "status": "Eingereicht / Déposé",
       "council": "NR",
-      "date": "2026-12-03",
-      "date_maj": "2026-12-03",
-      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264762",
-      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264762",
-      "mention": "Élu",
-      "text_de": "<p>Nach Artikel 84 Abs. 1 AIG überprüft das Staatssekretariat für Migration periodisch, ob die Voraussetzungen für eine vorläufige Aufnahme weiterhin erfüllt sind. Der Bericht des Bundesrates zur Motion 18.3409 dokumentiert eine Überprüfung bei eritreischen Staatsangehörigen. Uns interessiert, wie das SEM seinen gesetzlichen Auftrag seither erfüllt und wie es gemeinsam mit den Kantonen vorgeht, wenn die Identität ungeklärt bleibt oder konkrete Hinweise auf eine Täuschung vorliegen.<\/p><p>Wir bitten den Bundesrat, folgende Fragen zu beantworten:<\/p><ol><li>In welchen Abständen und nach welchen Kriterien überprüft das SEM, ob die Voraussetzungen für eine vorläufige Aufnahme weiterhin erfüllt sind? Wie stellt es sicher, dass auch Fälle ohne Meldung eines Kantons periodisch überprüft werden?<\/li><li>Wie viele vorläufige Aufnahmen hat das SEM seit 2021 pro Jahr materiell überprüft? Wie viele Aufhebungsverfügungen sind daraus hervorgegangen, wie viele wurden rechtskräftig und in wie vielen dieser Fälle ist die Ausreise dokumentiert? Ich bitte um die Gesamtzahlen und um einen gesonderten Ausweis für eritreische Staatsangehörige.<\/li><li>Bei wie vielen abgeschlossenen Asylverfahren blieb die Identität der betroffenen Person seit 2021 ungeklärt? Wie unterscheidet das SEM in seiner Praxis zwischen fehlenden Dokumenten, einer Verletzung der Mitwirkungspflicht und einer nachgewiesenen Täuschung? Wie oft hat die seit April 2025 zulässige Auswertung elektronischer Datenträger zur Klärung der Identität beigetragen?<\/li><li>Wie viele Fälle nachgewiesener Täuschung über Identität oder Herkunft hat das SEM seit 2021 festgestellt? In wie vielen Fällen wurde ein Statusentscheid überprüft, die zuständige kantonale Behörde informiert oder Strafanzeige erstattet?<\/li><li>Wie viele Fälle von Heimatreisen anerkannter Flüchtlinge hat das SEM seit 2021 abgeklärt? Wie oft führten diese Abklärungen zur Aberkennung der Flüchtlingseigenschaft oder zum Widerruf des Asyls? Wie viele dieser Fälle haben das Schweizer Staatsgebiet tatsächlich verlassen? Wie stellt das SEM sicher, dass die zuständige kantonale Behörde die Auswirkungen auf eine bestehende Aufenthalts- oder Niederlassungsbewilligung prüfen kann?<\/li><li>Falls die verlangten Zahlen ganz oder teilweise fehlen, welche Angaben fehlen konkret? Wie überprüft das EJPD in diesen Bereichen die Wirksamkeit des Vollzugs, und bis wann kann es dem Parlament belastbare Zahlen vorlegen?<\/li><\/ol>"
+      "date": "2026-12-01",
+      "date_maj": "2026-12-04",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268099",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268099",
+      "mention": "Titre uniquement",
+      "text": "<p>1. Pourquoi le DEFR n’a-t-il pas transmis les recours de la COMCO contre l’arrêt du Tribunal administratif fédéral dans le litige relatif à la fibre optique&nbsp;?<br>2. Pourquoi n’a-t-il pas rendu publiques ses motivations à ce sujet&nbsp;?<br>3. Pourquoi n’a-t-il pas opté pour la procédure d’autorisation exceptionnelle selon l’art.&nbsp;8 de la loi sur les cartels afin d’atteindre ses objectifs&nbsp;?<br>4. Comment le Conseil fédéral prévoit-il de garantir le bon fonctionnement de la concurrence dans le domaine du déploiement de la fibre optique&nbsp;?<\/p>",
+      "text_de": "<p>1. Weshalb hat das WBF die Beschwerde der WEKO gegen das Urteil des Bundesverwaltungsgerichts im Glasfaserstreit nicht an das Bundesgericht weitergeleitet?<br>2. Weshalb hat das WBF seine Gründe hierfür nicht öffentlich gemacht?<br>3. Weshalb hat das WBF für die Verfolgung seiner Ziele nicht das Verfahren der Ausnahmegenehmigung nach Artikel 8 Kartellgesetz gewählt?<br>4. Wie möchte der Bundesrat künftig einen funktionierenden Wettbewerb beim Glasfaserausbau sicherstellen?<\/p>",
+      "tags": "Économie|Médias et communication",
+      "tags_de": "Wirtschaft|Medien und Kommunikation",
+      "tags_it": "Economia|Media e comunicazione"
     },
     {
       "shortId": "26.4755",
@@ -76,7 +80,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264755",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264755",
       "mention": "Élu",
-      "text": "<p>Le Conseil fédéral est chargé de négocier avec la France une révision de l'article 13 de l'accord du 9 octobre 2007 relatif à la coopération transfrontalière en matière judiciaire, policière et douanière afin de permettre aux agents poursuivants, sur une base de réciprocité, d'interpeller et de retenir provisoirement les personnes poursuivies sur le territoire de l'autre État lorsque les autorités compétentes de celui-ci ne sont pas en mesure d'intervenir à temps.<\/p>"
+      "text": "<p>Le Conseil fédéral est chargé de négocier avec la France une révision de l'article 13 de l'accord du 9 octobre 2007 relatif à la coopération transfrontalière en matière judiciaire, policière et douanière afin de permettre aux agents poursuivants, sur une base de réciprocité, d'interpeller et de retenir provisoirement les personnes poursuivies sur le territoire de l'autre État lorsque les autorités compétentes de celui-ci ne sont pas en mesure d'intervenir à temps.<\/p>",
+      "tags": "Politique internationale|Politique de sécurité|Droit international",
+      "tags_de": "Internationale Politik|Sicherheitspolitik|Internationales Recht",
+      "tags_it": "Politica internazionale|Politica di sicurezza|Diritto internazionale"
     },
     {
       "shortId": "26.4756",
@@ -93,27 +100,29 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264756",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264756",
       "mention": "Élu",
-      "text": "<p>Le Conseil fédéral est chargé de négocier avec la France une révision de l'article 13 de l'accord du 9 octobre 2007 relatif à la coopération transfrontalière en matière judiciaire, policière et douanière afin de permettre aux agents poursuivants, sur une base de réciprocité, d'interpeller et de retenir provisoirement les personnes poursuivies sur le territoire de l'autre État lorsque les autorités compétentes de celui-ci ne sont pas en mesure d'intervenir à temps.<\/p>"
+      "text": "<p>Le Conseil fédéral est chargé de négocier avec la France une révision de l'article 13 de l'accord du 9 octobre 2007 relatif à la coopération transfrontalière en matière judiciaire, policière et douanière afin de permettre aux agents poursuivants, sur une base de réciprocité, d'interpeller et de retenir provisoirement les personnes poursuivies sur le territoire de l'autre État lorsque les autorités compétentes de celui-ci ne sont pas en mesure d'intervenir à temps.<\/p>",
+      "tags": "Politique internationale|Politique de sécurité|Droit international",
+      "tags_de": "Internationale Politik|Sicherheitspolitik|Internationales Recht",
+      "tags_it": "Politica internazionale|Politica di sicurezza|Diritto internazionale"
     },
     {
-      "shortId": "26.8179",
-      "title": "Voyage en Corée du Nord. Coûts et utilité",
-      "title_de": "Nordkorea:  Kosten und bleibender Nutzen",
-      "author": "Bullakaj Arbër",
-      "party": "PS",
-      "type": "Fra.",
+      "shortId": "26.4762",
+      "title": "Titre suit",
+      "title_de": "Überprüfung vorläufiger Aufnahmen und Umgang mit ungeklärter Identität. Wie vollzieht der Bund das geltende Recht?",
+      "title_it": "Titolo segue",
+      "author": "FDP-Liberale Fraktion",
+      "type": "Ip.",
       "status": "Eingereicht / Déposé",
       "council": "NR",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "date_maj": "2026-12-03",
-      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268179",
-      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268179",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264762",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264762",
       "mention": "Élu",
-      "text": "<p>- À combien se sont élevés les coûts totaux du voyage en Corée du conseiller fédéral Ignazio Cassis et de sa délégation, effectué du 29&nbsp;au&nbsp;31&nbsp;octobre&nbsp;2026&nbsp;? Quelle part correspondait à la visite de la Corée du Nord&nbsp;? À combien se sont élevés les coûts liés à la réouverture, à l’activité et à la fermeture du bureau de Pyongyang&nbsp;?<br>- Quelle utilité ce voyage a-t-il encore à la suite de la fermeture du bureau et de l’expulsion du représentant suisse&nbsp;? Que pense le Conseil fédéral du rapport coûts-bénéfices&nbsp;?&nbsp;<\/p>",
-      "text_de": "<p>- Wie hoch waren die Gesamtkosten der Korea-Reise von Bundesrat Cassis und seiner Delegation vom 29.–31. Oktober 2026, welcher Anteil entfiel auf Nordkorea und welche Kosten entstanden für Wiedereröffnung, Betrieb und Schliessung des Büros in Pjöngjang?<br>- Welche konkreten Ergebnisse haben nach der angeordneten Büroschliessung und der Ausweisung des Schweizer Vertreters Bestand, und wie beurteilt der Bundesrat das Verhältnis von Aufwand und Nutzen?&nbsp;<\/p>",
-      "tags": "Politique d'Etat|Politique internationale|Finances",
-      "tags_de": "Staatspolitik|Internationale Politik|Finanzwesen",
-      "tags_it": "Politica nazionale|Politica internazionale|Finanze"
+      "text_de": "<p>Nach Artikel 84 Abs. 1 AIG überprüft das Staatssekretariat für Migration periodisch, ob die Voraussetzungen für eine vorläufige Aufnahme weiterhin erfüllt sind. Der Bericht des Bundesrates zur Motion 18.3409 dokumentiert eine Überprüfung bei eritreischen Staatsangehörigen. Uns interessiert, wie das SEM seinen gesetzlichen Auftrag seither erfüllt und wie es gemeinsam mit den Kantonen vorgeht, wenn die Identität ungeklärt bleibt oder konkrete Hinweise auf eine Täuschung vorliegen.<\/p><p>Wir bitten den Bundesrat, folgende Fragen zu beantworten:<\/p><ol><li>In welchen Abständen und nach welchen Kriterien überprüft das SEM, ob die Voraussetzungen für eine vorläufige Aufnahme weiterhin erfüllt sind? Wie stellt es sicher, dass auch Fälle ohne Meldung eines Kantons periodisch überprüft werden?<\/li><li>Wie viele vorläufige Aufnahmen hat das SEM seit 2021 pro Jahr materiell überprüft? Wie viele Aufhebungsverfügungen sind daraus hervorgegangen, wie viele wurden rechtskräftig und in wie vielen dieser Fälle ist die Ausreise dokumentiert? Ich bitte um die Gesamtzahlen und um einen gesonderten Ausweis für eritreische Staatsangehörige.<\/li><li>Bei wie vielen abgeschlossenen Asylverfahren blieb die Identität der betroffenen Person seit 2021 ungeklärt? Wie unterscheidet das SEM in seiner Praxis zwischen fehlenden Dokumenten, einer Verletzung der Mitwirkungspflicht und einer nachgewiesenen Täuschung? Wie oft hat die seit April 2025 zulässige Auswertung elektronischer Datenträger zur Klärung der Identität beigetragen?<\/li><li>Wie viele Fälle nachgewiesener Täuschung über Identität oder Herkunft hat das SEM seit 2021 festgestellt? In wie vielen Fällen wurde ein Statusentscheid überprüft, die zuständige kantonale Behörde informiert oder Strafanzeige erstattet?<\/li><li>Wie viele Fälle von Heimatreisen anerkannter Flüchtlinge hat das SEM seit 2021 abgeklärt? Wie oft führten diese Abklärungen zur Aberkennung der Flüchtlingseigenschaft oder zum Widerruf des Asyls? Wie viele dieser Fälle haben das Schweizer Staatsgebiet tatsächlich verlassen? Wie stellt das SEM sicher, dass die zuständige kantonale Behörde die Auswirkungen auf eine bestehende Aufenthalts- oder Niederlassungsbewilligung prüfen kann?<\/li><li>Falls die verlangten Zahlen ganz oder teilweise fehlen, welche Angaben fehlen konkret? Wie überprüft das EJPD in diesen Bereichen die Wirksamkeit des Vollzugs, und bis wann kann es dem Parlament belastbare Zahlen vorlegen?<\/li><\/ol>",
+      "tags": "Politique migratoire",
+      "tags_de": "Migration",
+      "tags_it": "Migrazione"
     },
     {
       "shortId": "26.8129",
@@ -134,6 +143,26 @@
       "tags": "Questions sociales|Politique migratoire",
       "tags_de": "Soziale Fragen|Migration",
       "tags_it": "Questioni sociali|Migrazione"
+    },
+    {
+      "shortId": "26.8179",
+      "title": "Voyage en Corée du Nord. Coûts et utilité",
+      "title_de": "Nordkorea:  Kosten und bleibender Nutzen",
+      "author": "Bullakaj Arbër",
+      "party": "PS",
+      "type": "Fra.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-02",
+      "date_maj": "2026-12-03",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268179",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268179",
+      "mention": "Élu",
+      "text": "<p>- À combien se sont élevés les coûts totaux du voyage en Corée du conseiller fédéral Ignazio Cassis et de sa délégation, effectué du 29&nbsp;au&nbsp;31&nbsp;octobre&nbsp;2026&nbsp;? Quelle part correspondait à la visite de la Corée du Nord&nbsp;? À combien se sont élevés les coûts liés à la réouverture, à l’activité et à la fermeture du bureau de Pyongyang&nbsp;?<br>- Quelle utilité ce voyage a-t-il encore à la suite de la fermeture du bureau et de l’expulsion du représentant suisse&nbsp;? Que pense le Conseil fédéral du rapport coûts-bénéfices&nbsp;?&nbsp;<\/p>",
+      "text_de": "<p>- Wie hoch waren die Gesamtkosten der Korea-Reise von Bundesrat Cassis und seiner Delegation vom 29.–31. Oktober 2026, welcher Anteil entfiel auf Nordkorea und welche Kosten entstanden für Wiedereröffnung, Betrieb und Schliessung des Büros in Pjöngjang?<br>- Welche konkreten Ergebnisse haben nach der angeordneten Büroschliessung und der Ausweisung des Schweizer Vertreters Bestand, und wie beurteilt der Bundesrat das Verhältnis von Aufwand und Nutzen?&nbsp;<\/p>",
+      "tags": "Politique d'Etat|Politique internationale|Finances",
+      "tags_de": "Staatspolitik|Internationale Politik|Finanzwesen",
+      "tags_it": "Politica nazionale|Politica internazionale|Finanze"
     },
     {
       "shortId": "26.4751",
@@ -197,7 +226,7 @@
     },
     {
       "shortId": "26.8157",
-      "title": "Titre suit",
+      "title": "Chaos au centre fédéral pour requérants d’asile d’Altstätten. Le Conseil fédéral abandonne-t-il la vallée saint-galloise du Rhin ?",
       "title_de": "Chaos im Bundesasylzentrum Altstätten – lässt der Bundesrat das St. Galler Rheintal im Stich?",
       "author": "Egger Mike",
       "party": "UDC",
@@ -209,6 +238,7 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268157",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268157",
       "mention": "Élu",
+      "text": "<p>Face à la situation intenable autour du centre fédéral pour requérants d’asile d’Altstätten (SG), le maire a soumis au SEM, par courrier du 17&nbsp;novembre&nbsp;2026, une liste de revendications motivées.<br>Le Conseil fédéral est-il disposé à exiger que le SEM prenne position sur ces revendications dans le délai de 20&nbsp;jours fixé par la ville d’Altstätten et qu’il les mette en œuvre de manière rigoureuse, notamment en ce qui concerne les horaires d’ouverture du centre&nbsp;?<\/p>",
       "text_de": "<p>Aufgrund der unhaltbaren Zustände rund um das Bundesasylzentrum in Altstätten (SG) hat der Stadtpräsident dem SEM mit Schreiben vom 17. November 2026 einen berechtigten Forderungskatalog unterbreitet.<br>Ist der Bundesrat bereit, dafür zu sorgen, dass das SEM innerhalb der von der Stadt Altstätten gesetzten Frist von 20 Tagen zu den Forderungen Stellung nimmt und diese konsequent umsetzt, insbesondere hinsichtlich der Öffnungszeiten des Bundesasylzentrums?<\/p>",
       "tags": "Politique migratoire",
       "tags_de": "Migration",
@@ -326,7 +356,7 @@
     },
     {
       "shortId": "26.8072",
-      "title": "Titre suit",
+      "title": "Pourquoi la Suisse n’a-t-elle pas signé la déclaration de Dublin ?",
       "title_de": "Warum hat die Schweiz die Dubliner Erklärung nicht unterzeichnet?",
       "author": "Schneider-Schneiter Elisabeth",
       "party": "Le Centre",
@@ -338,6 +368,7 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268072",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268072",
       "mention": "Élu",
+      "text": "<p>Le sommet de la Communauté politique européenne, qui s’est tenu à Dublin le 12&nbsp;novembre 2026, a donné lieu à l’adoption d’une déclaration sur les principes clés de la sécurité européenne. Les États signataires réaffirment leur soutien indéfectible à l’indépendance, à la souveraineté et à l’intégrité territoriale des États, notamment de l’Ukraine, dans leurs frontières internationalement reconnues. La Suisse n’a pas signé cette déclaration.<br>Quels motifs ont conduit le Conseil fédéral à prendre cette décision&nbsp;?<\/p>",
       "text_de": "<p>Am Gipfel der Europäischen Politischen Gemeinschaft vom 12. November 2026 in Dublin bekräftigten die Unterzeichnerstaaten der Erklärung über zentrale Grundsätze der europäischen Sicherheit ihre Unterstützung für die Unabhängigkeit, Souveränität und territoriale Integrität von Staaten innerhalb ihrer international anerkannten Grenzen, insbesondere der Ukraine. Die Schweiz hat die Erklärung nicht unterzeichnet.<br>Aus welchen Gründen hat der Bundesrat darauf verzichtet, die Erklärung zu unterzeichnen?<\/p>",
       "tags": "Politique internationale|Politique de sécurité",
       "tags_de": "Internationale Politik|Sicherheitspolitik",
