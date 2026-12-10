@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated": "2026-12-10T01:58:41",
-    "total_count": 4052,
+    "updated": "2026-12-10T09:09:22",
+    "total_count": 4053,
     "source": "Swiss Parliament API",
     "legislature": 52,
-    "new_ids": ["26.8209", "26.8216", "26.8228", "26.8234", "26.8241", "26.8255", "26.8261", "26.8256", "26.8259"]
+    "new_ids": ["26.8209", "26.8216", "26.8228", "26.8234", "26.8241", "26.8255", "26.8261", "26.8256", "26.8259", "26.1072"]
   },
   "session_summary": {
     "session_id": "2026-automne",
@@ -45,6 +45,23 @@
     }
   },
   "items": [
+    {
+      "shortId": "26.1072",
+      "title": "Titre suit",
+      "title_de": "Wehrpflichtige Ukrainer: Aussetzung der automatischen Aufenthaltsbewilligung B?",
+      "title_it": "Titolo segue",
+      "author": "Bischof Edgar",
+      "party": "UDC",
+      "type": "Fra.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-10",
+      "date_maj": "2026-12-10",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20261072",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20261072",
+      "mention": "Élu",
+      "text_de": "<p>Die automatische Umwandlung der Schutzstatus S nach 5 Jahren zur Aufenthaltsbewilligung B belastet die Gemeinden und Kantone finanziell massiv. Ist der Bundesrat bereit, die automatische Vergabe der Aufenthaltsbewilligung B an Wehrpflichtige aus der Ukraine auszusetzen und diese Personengruppe vorab einer individuellen Prüfung zu unterziehen?<\/p>"
+    },
     {
       "shortId": "26.8256",
       "title": "Le Parlement a chargé le Conseil fédéral d’adhérer à l’initiative visant une réforme de la Convention européenne des droits de l’homme. L’a-t-il fait ?",
