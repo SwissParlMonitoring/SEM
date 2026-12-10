@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated": "2026-12-09T05:15:48",
-    "total_count": 4050,
+    "updated": "2026-12-10T01:58:41",
+    "total_count": 4052,
     "source": "Swiss Parliament API",
     "legislature": 52,
-    "new_ids": ["26.8209", "26.8216", "26.8228", "26.8234", "26.8241", "26.8255", "26.8261"]
+    "new_ids": ["26.8209", "26.8216", "26.8228", "26.8234", "26.8241", "26.8255", "26.8261", "26.8256", "26.8259"]
   },
   "session_summary": {
     "session_id": "2026-automne",
@@ -46,6 +46,46 @@
   },
   "items": [
     {
+      "shortId": "26.8256",
+      "title": "Le Parlement a chargé le Conseil fédéral d’adhérer à l’initiative visant une réforme de la Convention européenne des droits de l’homme. L’a-t-il fait ?",
+      "title_de": "Hat der Bundesrat den Parlamentsauftrag erfüllt, sich der Initiative zur Reform der Europäischen Menschenrechtskonvention (EMRK) anzuschliessen?",
+      "author": "Schmid Pascal",
+      "party": "UDC",
+      "type": "Fra.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-08",
+      "date_maj": "2026-12-10",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268256",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268256",
+      "mention": "Élu",
+      "text": "<p>Le 11&nbsp;mars&nbsp;2026, le Parlement a chargé le Conseil fédéral (motion 25.3739) de se rallier à l’initiative de réforme de la Convention européenne des droits de l’homme lancée par le Danemark, l’Italie, l’Autriche, la Belgique, la Pologne, la Tchéquie, l’Estonie, la Lettonie et la Lituanie. Le but de l’initiative est de garantir le respect du principe de subsidiarité, de limiter la jurisprudence envahissante de la Cour européenne des droits de l’homme et de préserver la marge de manœuvre nationale en matière de sécurité et de politique migratoire afin de protéger la population.<br>Cette motion a-t-elle été mise en œuvre&nbsp;?<br>Si non&nbsp;: quand la lettre sera-t-elle envoyée à Strasbourg&nbsp;?<\/p>",
+      "text_de": "<p>Am 11.03.2026 hat das Parlament den Bundesrat beauftragt (25.3739), sich der EMRK-Reforminitiative von Dänemark, Italien, Österreich, Belgien, Polen, Tschechien, Estland, Lettland und Litauen anzuschliessen. Ihr Ziel ist die Achtung der Subsidiarität, die Begrenzung der ausufernden Rechtsprechung des EGMR und die Wahrung nationaler Spielräume in der Migrations- und Sicherheitspolitik zum Schutz der Bevölkerung.<br>Wurde dieser Auftrag umgesetzt?<br>Falls nein: Wann geht dieser Brief nach Strassburg?<\/p>",
+      "tags": "Politique internationale|Droit international",
+      "tags_de": "Internationale Politik|Internationales Recht",
+      "tags_it": "Politica internazionale|Diritto internazionale"
+    },
+    {
+      "shortId": "26.8259",
+      "title": "Quelles règles en cas de violence dans les centres fédéraux pour requérants d’asile ?",
+      "title_de": "Regeln bei Gewalt in Bundesasylzentren?",
+      "author": "Rüegger Monika",
+      "party": "UDC",
+      "type": "Fra.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-08",
+      "date_maj": "2026-12-10",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268259",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268259",
+      "mention": "Élu",
+      "text": "<p>Depuis des années, l’UDC réclame un durcissement des règles dans les centres fédéraux pour requérants d’asile, notamment en cas d’infractions. Le DFJP, sous la houlette du conseiller fédéral Beat Jans, est responsable des règles d’exploitation de ces centres.<br>1. Pourquoi y observe-t-on des bagarres, des actes de violence et une criminalité accrue&nbsp;?<br>2. Quelles y sont les règles applicables en cas d’infractions et quelles mesures concrètes sont prises&nbsp;? Dans quelles conditions recourt-on à la détention, <br>aux fouilles, aux restrictions de sortie ou à la réduction de l’argent de poche&nbsp;?<\/p>",
+      "text_de": "<p>Die SVP fordert seit Jahren strengere Regeln in Bundesasylzentren, insbesondere bei Straftaten. Das EJPD unter Bundesrat Beat Jans ist für die Betriebsregeln zuständig.<br>1. Warum gibt es in BAZ Schlägereien, Gewalt und eine erhöhte Kriminalität?<br>2. Welche Regeln gelten in Bundesasylzentren bei Straftaten, und welche Massnahmen werden konkret ergriffen? Unter welchen Voraussetzungen kommen Arrest,&nbsp;<br>Durchsuchungen, Ausgangsbeschränkungen oder Taschengeldkürzungen zur Anwendung?<\/p>",
+      "tags": "Politique de sécurité|Questions sociales|Politique migratoire",
+      "tags_de": "Sicherheitspolitik|Soziale Fragen|Migration",
+      "tags_it": "Politica di sicurezza|Questioni sociali|Migrazione"
+    },
+    {
       "shortId": "26.8216",
       "title": "Pacte européen sur la migration et l’asile et procédure de filtrage, quels premiers bilans en termes de respect des droits humains ?",
       "title_de": "Titel folgt",
@@ -59,12 +99,15 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268216",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268216",
       "mention": "Élu",
-      "text": "<p>Dans le cadre de la reprise partielle du Pacte européen sur la migration et l’asile, la Suisse doit notamment intégrer la procédure de filtrage (screening).&nbsp;<br>- Comment les compétences sont-elles réparties entre autorités fédérales et cantonales ?&nbsp;<br>- Dans quels aéroports et CFA est-elle en vigueur ?&nbsp;<br>- Des premiers bilans de sa mise en œuvre et du respect des droits humains ont-ils été réalisés ?&nbsp;<br>- Le personnel chargé du screening a-t-il reçu une formation spécifique à la détection des vulnérabilités ?<\/p>"
+      "text": "<p>Dans le cadre de la reprise partielle du Pacte européen sur la migration et l’asile, la Suisse doit notamment intégrer la procédure de filtrage (screening).&nbsp;<br>- Comment les compétences sont-elles réparties entre autorités fédérales et cantonales ?&nbsp;<br>- Dans quels aéroports et CFA est-elle en vigueur ?&nbsp;<br>- Des premiers bilans de sa mise en œuvre et du respect des droits humains ont-ils été réalisés ?&nbsp;<br>- Le personnel chargé du screening a-t-il reçu une formation spécifique à la détection des vulnérabilités ?<\/p>",
+      "tags": "Politique européenne|Transports|Droit international|Politique migratoire",
+      "tags_de": "Europapolitik|Verkehr|Internationales Recht|Migration",
+      "tags_it": "Politica europea|Trasporti|Diritto internazionale|Migrazione"
     },
     {
       "shortId": "26.8228",
       "title": "La réinstallation de réfugiés a-t-elle repris à plein régime ?",
-      "title_de": "Titel folgt",
+      "title_de": "Ist das Resettlement von Flüchtlingen wieder in vollem Gange?",
       "author": "Bühler Manfred",
       "party": "UDC",
       "type": "Fra.",
@@ -75,7 +118,11 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268228",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268228",
       "mention": "Élu",
-      "text": "<p>Il semble que le SEM a repris les réinstallations de réfugiés en Suisse.<br>1. Depuis le début de l’année 2026 combien de cas de réinstallation sont arrivés en Suisse&nbsp;?<br>2. De quels pays ont -ils été réinstallés&nbsp;?<br>3. Quelle est leur nationalité&nbsp;?<br>4. Avaient-ils tous un lien avec la Suisse?<br>5. A quels cantons ont-ils été attribués&nbsp;?<br>6. Quels sont les frais globaux des voyages de ces différents groupes de réfugiés&nbsp;?<\/p>"
+      "text": "<p>Il semble que le SEM a repris les réinstallations de réfugiés en Suisse.<br>1. Depuis le début de l’année 2026 combien de cas de réinstallation sont arrivés en Suisse&nbsp;?<br>2. De quels pays ont -ils été réinstallés&nbsp;?<br>3. Quelle est leur nationalité&nbsp;?<br>4. Avaient-ils tous un lien avec la Suisse?<br>5. A quels cantons ont-ils été attribués&nbsp;?<br>6. Quels sont les frais globaux des voyages de ces différents groupes de réfugiés&nbsp;?<\/p>",
+      "text_de": "<p>Das Staatssekretariat für Migration hat offenbar die Neuansiedlung von Flüchtlingen in der Schweiz wieder aufgenommen.<br>1. Wie viele Resettlement-Fälle gab es in der Schweiz seit Anfang&nbsp;2026?<br>2. Aus welchen Ländern wurden sie neu angesiedelt?<br>3. Welche Staatsangehörigkeiten haben sie?<br>4. Hatten sie alle eine Verbindung zur Schweiz?<br>5. Welchen Kantonen wurden sie zugewiesen?<br>6. Wie hoch sind die Gesamtkosten für die Reisen der verschiedenen Flüchtlingsgruppen?<\/p>",
+      "tags": "Politique migratoire",
+      "tags_de": "Migration",
+      "tags_it": "Migrazione"
     },
     {
       "shortId": "26.8234",
@@ -91,11 +138,14 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268234",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268234",
       "mention": "Élu",
-      "text_de": "<p>Die Schweiz leistet 2024–2026 im Nordosten Nigerias humanitäre Hilfe von jährlich 4 Mio. Franken. Wie und mit welchen Mitteln führt der Bundesrat diese Hilfe und die übrigen Projekte in Nigeria 2027–2028 weiter, insbesondere zur Friedensförderung, Extremismusprävention und Rehabilitation sowie im Rahmen der Migrationspartnerschaft? Wie will er in der IZA-Strategie 2029–2032 der besonderen Gefährdung religiöser Gemeinschaften und den regionalen Fluchtbewegungen Rechnung tragen?<\/p>"
+      "text_de": "<p>Die Schweiz leistet 2024–2026 im Nordosten Nigerias humanitäre Hilfe von jährlich 4 Mio. Franken. Wie und mit welchen Mitteln führt der Bundesrat diese Hilfe und die übrigen Projekte in Nigeria 2027–2028 weiter, insbesondere zur Friedensförderung, Extremismusprävention und Rehabilitation sowie im Rahmen der Migrationspartnerschaft? Wie will er in der IZA-Strategie 2029–2032 der besonderen Gefährdung religiöser Gemeinschaften und den regionalen Fluchtbewegungen Rechnung tragen?<\/p>",
+      "tags": "Politique internationale",
+      "tags_de": "Internationale Politik",
+      "tags_it": "Politica internazionale"
     },
     {
       "shortId": "26.8241",
-      "title": "Titre suit",
+      "title": "Centre fédéral pour requérants d’asile du Glaubenberg ",
       "title_de": "BAZ Glaubenberg ",
       "author": "Rüegger Monika",
       "party": "UDC",
@@ -107,7 +157,11 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268241",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268241",
       "mention": "Élu",
-      "text_de": "<p>1. Wie viele Personen im BAZ Glaubenberg verfügen über einen rechtskräftigen Wegweisungsentscheid,&nbsp;<br>2. weshalb halten sich diese Personen weiterhin in der Schweiz auf und&nbsp;<br>3. welche Massnahmen werden zur Durchsetzung der Wegweisungen getroffen?<br>4. Beabsichtigt der Bund, das BAZ Glaubenberg über den 30. Juni 2028 hinaus weiterzuführen, und&nbsp;<br>5. inwiefern werden die bisherigen sicherheitsrelevanten Vorfälle bei dieser Entscheidung berücksichtigt?<\/p>"
+      "text": "<p>1. Combien de personnes hébergées dans le centre du Glaubenberg font l’objet d’une décision de renvoi entrée en force ?&nbsp;<br>2. Pour quelles raisons ces personnes séjournent-elles encore en Suisse ?&nbsp;<br>3. Quelles mesures sont prises pour faire exécuter ces décisions de renvoi ?<br>4. La Confédération entend-elle poursuivre l’exploitation de ce centre au-delà du 30 juin 2028 ?&nbsp;<br>5. Dans quelle mesure les incidents de sécurité survenus dans le centre sont-ils pris en compte dans cette décision&nbsp;?<\/p>",
+      "text_de": "<p>1. Wie viele Personen im BAZ Glaubenberg verfügen über einen rechtskräftigen Wegweisungsentscheid,&nbsp;<br>2. weshalb halten sich diese Personen weiterhin in der Schweiz auf und&nbsp;<br>3. welche Massnahmen werden zur Durchsetzung der Wegweisungen getroffen?<br>4. Beabsichtigt der Bund, das BAZ Glaubenberg über den 30. Juni 2028 hinaus weiterzuführen, und&nbsp;<br>5. inwiefern werden die bisherigen sicherheitsrelevanten Vorfälle bei dieser Entscheidung berücksichtigt?<\/p>",
+      "tags": "Politique migratoire",
+      "tags_de": "Migration",
+      "tags_it": "Migrazione"
     },
     {
       "shortId": "26.8255",
@@ -123,11 +177,14 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268255",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268255",
       "mention": "Élu",
-      "text_de": "<p>1. Welche Nationalitäten und welchen Status haben die an der Schlägerei beteiligten Querulanten?<\/p><p>2. Wie viele Asylsuchende ohne Aussicht auf Asyl sind derzeit im BAZ Glaubenberg untergebracht?<\/p><p>3. Wie lange sind diese schon in der Schweiz?<\/p><p>4. Weshalb werden Personen mit rechtskräftigem Wegweisungsentscheid nicht umgehend zurückgeschafft?<\/p><p>5. Wie hoch ist der Sachschaden aus der Massenschlägerei vom 6. Dezember?<\/p>"
+      "text_de": "<p>1. Welche Nationalitäten und welchen Status haben die an der Schlägerei beteiligten Querulanten?<\/p><p>2. Wie viele Asylsuchende ohne Aussicht auf Asyl sind derzeit im BAZ Glaubenberg untergebracht?<\/p><p>3. Wie lange sind diese schon in der Schweiz?<\/p><p>4. Weshalb werden Personen mit rechtskräftigem Wegweisungsentscheid nicht umgehend zurückgeschafft?<\/p><p>5. Wie hoch ist der Sachschaden aus der Massenschlägerei vom 6. Dezember?<\/p>",
+      "tags": "Politique migratoire",
+      "tags_de": "Migration",
+      "tags_it": "Migrazione"
     },
     {
       "shortId": "26.8261",
-      "title": "Titre suit",
+      "title": "Taux d’occupation des centres fédéraux pour requérants d’asile",
       "title_de": "Auslastung in den BAZ",
       "author": "Steinemann Barbara",
       "party": "UDC",
@@ -139,11 +196,15 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268261",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268261",
       "mention": "Élu",
-      "text_de": "<p>Wie hoch ist per bestimmtem Stichdatum die Belegung in den Bundesasylzentren?<\/p><p>Wie lange sind die aktuellen Asylbewerber durchschnittlich schon in der Schweiz?&nbsp;<\/p><p>Wie lange dauerten die fünf längsten Asylverfahren der letzten fünf Jahre?&nbsp;<\/p>"
+      "text": "<p>Quel est le taux d’occupation des centres fédéraux pour requérants d’asile à une date de référence donnée&nbsp;?<\/p><p>Depuis combien de temps, en moyenne, les requérants d’asile actuels se trouvent-ils en Suisse&nbsp;?&nbsp;<\/p><p>Combien de temps ont duré les cinq procédures d’asile les plus longues de ces cinq dernières années&nbsp;?&nbsp;<\/p>",
+      "text_de": "<p>Wie hoch ist per bestimmtem Stichdatum die Belegung in den Bundesasylzentren?<\/p><p>Wie lange sind die aktuellen Asylbewerber durchschnittlich schon in der Schweiz?&nbsp;<\/p><p>Wie lange dauerten die fünf längsten Asylverfahren der letzten fünf Jahre?&nbsp;<\/p>",
+      "tags": "Politique migratoire",
+      "tags_de": "Migration",
+      "tags_it": "Migrazione"
     },
     {
       "shortId": "26.8209",
-      "title": "Titre suit",
+      "title": "À quelle fréquence les cantons et les communes doivent-ils soulager la Confédération dans la prise en charge des demandeurs d’asile ?",
       "title_de": "Wie häufig müssen Kantone und Gemeinden den Bund bei der Unterbringung von Asylbewerbern entlasten?",
       "author": "Steinemann Barbara",
       "party": "UDC",
@@ -155,6 +216,7 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268209",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268209",
       "mention": "Élu",
+      "text": "<p>La réforme de l’asile de 2016 érigeait en principe que les requérants devaient rester dans les structures d’accueil fédérales jusqu’à ce qu’une décision soit rendue concernant leur demande. Le but était d’alléger la charge des cantons et des communes.&nbsp;<\/p><p>Combien de procédures d’asile sont en cours à une date de référence donnée cette année&nbsp;? Combien des personnes concernées ne se trouvent-elles pas dans un centre fédéral de requérants d’asile à cette même date&nbsp;?<\/p>",
       "text_de": "<p>Kern der Asylreform von 2016 war, dass Asylbewerber so lange in den Bundesasylstrukturen verbleiben, bis über ihr Gesuch entschieden wurde. So sollten die Kantone und Gemeinden entlastet werden.&nbsp;<\/p><p>Wie viele Personen befinden sich per einem bestimmten Stichdatum in diesem Jahr im Asylverfahren und wie viele davon befinden sich per gleichem Stichdatum nicht in einer Bundesasylanlage?<\/p>",
       "tags": "Politique d'Etat|Politique migratoire",
       "tags_de": "Staatspolitik|Migration",
