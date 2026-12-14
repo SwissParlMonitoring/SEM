@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-14T02:56:28",
+    "updated": "2026-12-14T09:17:24",
     "total_count": 4055,
     "source": "Swiss Parliament API",
     "legislature": 52,
@@ -133,7 +133,7 @@
     },
     {
       "shortId": "26.1072",
-      "title": "Titre suit",
+      "title": "Ukrainiens soumis à l’obligation de servir. Suspendre le passage automatique au permis B?",
       "title_de": "Wehrpflichtige Ukrainer: Aussetzung der automatischen Aufenthaltsbewilligung B?",
       "title_it": "Titolo segue",
       "author": "Bischof Edgar",
@@ -146,6 +146,7 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20261072",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20261072",
       "mention": "Élu",
+      "text": "<p>L’octroi automatique d’un permis de séjour B après cinq ans de statut de protection S représente une charge financière considérable pour les cantons et les communes. Le Conseil fédéral est-il disposé à suspendre le passage automatique au permis de séjour B pour les Ukrainiens soumis à l’obligation de servir et à subordonner la délivrance d’un permis B à un examen individuel préalable&nbsp;?<\/p>",
       "text_de": "<p>Die automatische Umwandlung der Schutzstatus S nach 5 Jahren zur Aufenthaltsbewilligung B belastet die Gemeinden und Kantone finanziell massiv. Ist der Bundesrat bereit, die automatische Vergabe der Aufenthaltsbewilligung B an Wehrpflichtige aus der Ukraine auszusetzen und diese Personengruppe vorab einer individuellen Prüfung zu unterziehen?<\/p>",
       "tags": "Politique migratoire",
       "tags_de": "Migration",
@@ -615,7 +616,7 @@
       "shortId": "26.4762",
       "title": "Titre suit",
       "title_de": "Überprüfung vorläufiger Aufnahmen und Umgang mit ungeklärter Identität. Wie vollzieht der Bund das geltende Recht?",
-      "title_it": "Titolo segue",
+      "title_it": "Verifica delle ammissioni provvisorie e prassi in caso di identità non accertata. In che modo la Confederazione esegue il diritto vigente?",
       "author": "FDP-Liberale Fraktion",
       "type": "Ip.",
       "status": "Eingereicht / Déposé",
@@ -634,7 +635,7 @@
       "shortId": "26.4751",
       "title": "Titre suit",
       "title_de": "Wie lässt sich die Wirkung von Asylreformen besser abschätzen?",
-      "title_it": "Titolo segue",
+      "title_it": "Come valutare meglio l'impatto delle riforme in materia di asilo?",
       "author": "Vietze Kris",
       "party": "PLR",
       "type": "Ip.",
