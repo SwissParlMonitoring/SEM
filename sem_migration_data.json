@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated": "2026-12-16T09:26:20",
-    "total_count": 4062,
+    "updated": "2026-12-16T20:39:07",
+    "total_count": 4068,
     "source": "Swiss Parliament API",
     "legislature": 52,
-    "new_ids": ["26.4815", "26.4821", "26.4826", "26.8263", "26.8264", "26.8266", "26.4768"]
+    "new_ids": ["26.4815", "26.4821", "26.4826", "26.8263", "26.8264", "26.8266", "26.4768", "26.4861", "26.4877", "26.4884", "26.4887", "26.4903", "26.4790"]
   },
   "session_summary": {
     "session_id": "2026-automne",
@@ -46,6 +46,111 @@
   },
   "items": [
     {
+      "shortId": "26.4861",
+      "title": "Interdictions d'entrée : une pratique à géométrie variable ?",
+      "title_de": "Titel folgt",
+      "title_it": "Titolo segue",
+      "author": "Addor Jean-Luc",
+      "party": "UDC",
+      "type": "Ip.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-16",
+      "date_maj": "2026-12-16",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264861",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264861",
+      "mention": "Élu",
+      "text": "<p>1. Quels éléments justifient le traitement différent, par fedpol, de Martin Sellner et de Raphaël Arnault ?<\/p><p>2. La pratique de fedpol en matière d'interdictions d'entrée est-elle ainsi à géométrie variable en fonction de l'appartenance politique des militants concernés ?<\/p><p>3. N'y a-t-il pas lieu, pour le Conseil fédéral, d'imposer une pratique plus cohérence - donc crédible - dans ses fonctions (ne le cachons pas) de police politique ?<\/p>"
+    },
+    {
+      "shortId": "26.4877",
+      "title": "Swiss Government Cloud : jusqu'à 7 milliards, pour quel niveau de souveraineté ?",
+      "title_de": "Titel folgt",
+      "title_it": "Titolo segue",
+      "author": "Chappuis Isabelle",
+      "party": "Le Centre",
+      "type": "Ip.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-16",
+      "date_maj": "2026-12-16",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264877",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264877",
+      "mention": "Élu",
+      "text": "<p>Le 20 octobre 2026, la Confédération a lancé l'appel d'offres du Swiss Government Cloud (SGC), dont le plafond atteint 7 milliards sur 14 ans et qui pourrait devenir le plus gros marché de son histoire. Suite aux réponses, pour la plupart identiques, du Conseil fédéral à plusieurs questions sur ce sujet, il est prié de répondre précisément aux questions suivantes :<\/p><ol><li>L'arrêté fédéral sur le SGC veut accroître la souveraineté numérique, en réduisant la dépendance envers des fournisseurs et des juridictions (art. 1, al. 1 et 2, let. a). Retenir un fournisseur américain, soumis au CLOUD Act, serait-il conforme à cet objectif ?<\/li><li>Il affirme que l'accès de fournisseurs étrangers aux données est totalement exclu au niveau III.<br>a) Comment le garantit-il si le fournisseur relève du droit américain, avec mises à jour ou télémaintenance ?<br>b) Cet accès est-il possible aux niveaux I et II ?<br>c) Si oui, accepte-t-il qu'un gouvernement étranger accède à des données fédérales, sensibles ou non (CLOUD Act) ?<br>d) Qui détiendra les clés de chiffrement ?<\/li><li>Il dit pouvoir exploiter seul le cloud privé pendant 12 mois, grâce au code déposé chez un tiers. Cela suffit-il pour l'autonomie d'exploitation du cloud privé voulue par l'arrêté (art. 1, al. 2, let. b) ?<br>a) Quelle part de l'exploitation, de la responsabilité et de l'autonomie la Confédération garde-t-elle ?<br>b) Si elle devait exploiter seule le cloud, en serait-elle capable ? Combien de spécialistes faudrait-il, les a-t-elle, des tests sont-ils prévus ?<\/li><li>Pour pouvoir changer de fournisseur :<br>a) A-t-il déjà un plan de sortie prêt si un État étranger ordonne à un fournisseur de couper ses services ?<br>b) Pourra-t-on le quitter sans frais (export des données, migration), comme l'UE l'impose dès le 12.01.27 ?<\/li><li>Il dit ne privilégier aucun fournisseur. Or l'art. 1, al. 4 de l'arrêté souhaite privilégier l'open source et les entreprises suisses. Pourquoi ne pas invoquer l'exception sécuritaire de la loi sur les marchés publics (art. 10, al. 4 LMP) ?<\/li><li>Il justifie le seuil de 500 millions par la stabilité.<br>a) Combien d'entreprises suisses l'atteignent (niveaux I et III) ?<br>b) Pourquoi interdire les consortiums mais admettre les sous-traitants ? Est-il cohérent d'écarter les entreprises suisses pour leur taille tout en leur fermant les marchés qui leur permettraient de grandir et de renforcer la souveraineté voulue par le Parlement ?<\/li><\/ol>"
+    },
+    {
+      "shortId": "26.4884",
+      "title": "Titre suit",
+      "title_de": "Asylunterkünfte in Städten und Gemeinden: Koordination zwischen Bund und Kanton, Vorlaufzeiten und Befristungen",
+      "title_it": "Titolo segue",
+      "author": "von Falkenstein Patricia",
+      "party": "LDP",
+      "type": "Ip.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-16",
+      "date_maj": "2026-12-16",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264884",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264884",
+      "mention": "Élu",
+      "text_de": "<ol><li>Steht der Bund in Kontakt mit den Kantonen, wenn es darum geht, Standorte für Asylunterkünfte in Städten und Gemeinden zu suchen?<\/li><li>Welche Auskünfte erhalten die Kantone vom Bund, um im Rahmen ihrer Verpflichtungen zur Unterbringung gem. Art.27 AsylG planen zu können?<\/li><li>Wie lang ist der zeitliche Vorlauf für die Kantone, um eine sorgfältige Planung von Unterbringungsmöglichkeiten unter Einbezug der Bevölkerung vornehmen zu können?<\/li><li>Hat der Bund Einfluss auf den Entscheid einer kantonalen Regierung, eine ursprünglich der Bevölkerung zugesagte 3 bis max. 5-Jahresbefristung einer Unterkunft am entsprechenden Standort um weitere 5 Jahre zu verlängern?<\/li><li>Wurden dem Bund vom Kanton Basel-Stadt vor 2023 oder aktuell weitere kantonale Standorte für Asylunterkünfte als Alternative zum Standort Erlenmattplatz mitgeteilt?<\/li><li>Verfügt der Bund in Absprache mit den Kantonen über ein Gesamtkonzept mit Varianten, welches Szenarien künftiger Entwicklungen der Asylunterbringung detailliert berücksichtigt?<\/li><\/ol>"
+    },
+    {
+      "shortId": "26.4887",
+      "title": "Titre suit",
+      "title_de": "Schweizer Beteiligung am «Return Hub» in Ruanda sichern",
+      "title_it": "Titolo segue",
+      "author": "Wasserfallen Christian",
+      "party": "PLR",
+      "type": "Mo.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-16",
+      "date_maj": "2026-12-16",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264887",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264887",
+      "mention": "Élu",
+      "text_de": "<p>Der Bundesrat wird beauftragt, die Schweiz am europäischen Pilotprojekt für ein Rückkehrzentrum («Return Hub») in Ruanda zu beteiligen. Er soll die fünf Initiativstaaten um Aufnahme der Schweiz bei der ersten Erweiterung ersuchen. Mit Ruanda und den europäischen Partnerstaaten regelt er die Zuständigkeiten und vereinbart ein Platzkontingent für die Schweiz sowie ein Kostendach für ihren Beitrag. Parallel dazu bereitet er mit den Kantonen den Vollzug vor und schafft die erforderlichen Gesetzesänderungen.<\/p>"
+    },
+    {
+      "shortId": "26.4903",
+      "title": "Titre suit",
+      "title_de": "Eritrea-Praxis rückgängig machen. Attraktivität der Schweiz senken statt erhöhen. Keine ordentliche Aufenthaltsbewilligung ohne ordentliche Identitätspapiere",
+      "title_it": "Titolo segue",
+      "author": "Friedli Esther",
+      "party": "UDC",
+      "type": "Mo.",
+      "status": "Eingereicht / Déposé",
+      "council": "SR",
+      "date": "2026-12-16",
+      "date_maj": "2026-12-16",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264903",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264903",
+      "mention": "Élu",
+      "text_de": "<p>Der Bundesrat wird beauftragt, die erforderlichen Massnahmen zu ergreifen und die notwendigen Gesetzesanpassungen vorzulegen,&nbsp;damit vorläufig Aufgenommene aus Eritrea und anderen Ländern nur ordentliche Aufenthaltsbewilligungen bekommen, wenn sie ihre Identität mit amtlichen Identitätspapieren ihres Heimatlandes offenlegen.<\/p>"
+    },
+    {
+      "shortId": "26.4790",
+      "title": "Titre suit",
+      "title_de": "Einsparpotenzial für die Schweiz durch eine stärkere Nutzung des von Frontex finanzierten Rückkehrhilfeprogramms",
+      "title_it": "Potenziale di risparmio per la Svizzera utilizzando maggiormente i programmi di rimpatrio finanziati da Frontex",
+      "author": "Gianini Simone",
+      "party": "PLR",
+      "type": "Po.",
+      "status": "Eingereicht / Déposé",
+      "council": "NR",
+      "date": "2026-12-10",
+      "date_maj": "2026-12-16",
+      "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264790",
+      "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264790",
+      "mention": "Élu",
+      "text_de": "<p>Der Bundesrat wird beauftragt zu prüfen, wie die Schweiz die Dienstleistungen der Europäischen Grenz- und Küstenwache (Frontex) in den Bereichen freiwillige Rückkehr, Wiedereingliederung und Rückführungen verstärkt nutzen kann, um so den Bundeshaushalt zu entlasten (gemäss dem Bericht des EJPD vom 20.&nbsp;Mai 2026).<\/p>",
+      "tags": "Politique internationale|Politique européenne|Politique migratoire",
+      "tags_de": "Internationale Politik|Europapolitik|Migration",
+      "tags_it": "Politica internazionale|Politica europea|Migrazione"
+    },
+    {
       "shortId": "26.8263",
       "title": "Charges sanitaires particulières des cantons frontaliers : quelle participation fédérale ?",
       "author": "Sormanni Daniel",
@@ -58,7 +163,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268263",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268263",
       "mention": "Élu",
-      "text": "<p>Genève supporte d'importants coûts de santé, notamment près de 30 millions de francs en 2025 pour les sans-papiers non assurés. Le Conseil fédéral a-t-il évalué les charges sanitaires spécifiques des cantons frontaliers et leur financement ? Envisage-t-il une participation fédérale supplémentaire lorsque des coûts particuliers, non couverts par les assurances, pèsent sur ces cantons ?<\/p>"
+      "text": "<p>Genève supporte d'importants coûts de santé, notamment près de 30 millions de francs en 2025 pour les sans-papiers non assurés. Le Conseil fédéral a-t-il évalué les charges sanitaires spécifiques des cantons frontaliers et leur financement ? Envisage-t-il une participation fédérale supplémentaire lorsque des coûts particuliers, non couverts par les assurances, pèsent sur ces cantons ?<\/p>",
+      "tags": "Finances|Politique migratoire|Santé",
+      "tags_de": "Finanzwesen|Migration|Gesundheit",
+      "tags_it": "Finanze|Migrazione|Salute"
     },
     {
       "shortId": "26.8264",
@@ -73,7 +181,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268264",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268264",
       "mention": "Élu",
-      "text": "<p>À Genève, près de 30 millions de francs ont été consacrés en 2025 aux soins des sans-papiers non assurés. Le Conseil fédéral dispose-t-il des dépenses correspondantes pour chacun des 26 cantons sur les cinq dernières années, en distinguant hospitalisations, soins ambulatoires et subsides LAMal ? À défaut, entend-il établir un relevé national précisant les montants pris en charge par la Confédération, les cantons et les communes ?<\/p>"
+      "text": "<p>À Genève, près de 30 millions de francs ont été consacrés en 2025 aux soins des sans-papiers non assurés. Le Conseil fédéral dispose-t-il des dépenses correspondantes pour chacun des 26 cantons sur les cinq dernières années, en distinguant hospitalisations, soins ambulatoires et subsides LAMal ? À défaut, entend-il établir un relevé national précisant les montants pris en charge par la Confédération, les cantons et les communes ?<\/p>",
+      "tags": "Finances|Politique migratoire|Santé",
+      "tags_de": "Finanzwesen|Migration|Gesundheit",
+      "tags_it": "Finanze|Migrazione|Salute"
     },
     {
       "shortId": "26.8266",
@@ -88,7 +199,10 @@
       "url_fr": "https://www.parlament.ch/fr/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268266",
       "url_de": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20268266",
       "mention": "Élu",
-      "text": "<p>La Confédération ne finance pas de manière générale l'hébergement d'urgence des sans-abri hors asile. Dispose-t-elle de chiffres sur les dépenses supportées par chaque canton et ses communes ? Envisage-t-elle une participation financière fédérale tenant compte du nombre de personnes hébergées et des charges particulières supportées par les cantons frontaliers comme Genève ?<\/p>"
+      "text": "<p>La Confédération ne finance pas de manière générale l'hébergement d'urgence des sans-abri hors asile. Dispose-t-elle de chiffres sur les dépenses supportées par chaque canton et ses communes ? Envisage-t-elle une participation financière fédérale tenant compte du nombre de personnes hébergées et des charges particulières supportées par les cantons frontaliers comme Genève ?<\/p>",
+      "tags": "Politique d'Etat|Finances|Questions sociales|Aménagement du territoire et logement",
+      "tags_de": "Staatspolitik|Finanzwesen|Soziale Fragen|Raumplanung und Wohnungswesen",
+      "tags_it": "Politica nazionale|Finanze|Questioni sociali|Pianificazione territoriale e alloggi"
     },
     {
       "shortId": "26.4815",
