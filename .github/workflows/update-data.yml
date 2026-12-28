@@ -1,10 +1,6 @@
 name: Update Parliament Data
 
 on:
-  schedule:
-    # 2x par jour: 13h et 22h Suisse (12h et 21h UTC)
-    - cron: '0 12 * * *'   # 13h CH
-    - cron: '0 21 * * *'   # 22h CH
   workflow_dispatch: # Permet l'exécution manuelle
 
 # Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
